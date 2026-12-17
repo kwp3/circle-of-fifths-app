@@ -20,7 +20,6 @@ export default function ProgressionPlayer({
   const [currentBeat, setCurrentBeat] = useState(0);
 
   const audioContextRef = useRef<AudioContext | null>(null);
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
   const nextBeatTimeRef = useRef<number>(0);
   const currentBeatRef = useRef<number>(0);
   const currentChordRef = useRef<number>(0);
@@ -92,32 +91,22 @@ export default function ProgressionPlayer({
     }
   }, [bpm, beatsPerChord, progression, getAudioContext, playClick, playChord]);
 
-  const start = useCallback(async () => {
+  const start = async () => {
     await audioEngine.resume();
     const ctx = getAudioContext();
     if (ctx.state === 'suspended') {
       await ctx.resume();
     }
-
-    nextBeatTimeRef.current = ctx.currentTime;
-    currentBeatRef.current = 0;
-    currentChordRef.current = 0;
-
-    intervalRef.current = setInterval(scheduleBeat, 25);
     setIsPlaying(true);
-  }, [getAudioContext, scheduleBeat]);
+  };
 
-  const stop = useCallback(() => {
-    if (intervalRef.current) {
-      clearInterval(intervalRef.current);
-      intervalRef.current = null;
-    }
+  const stop = () => {
     setIsPlaying(false);
     setCurrentBeat(0);
     setCurrentChordIndex(0);
     currentBeatRef.current = 0;
     currentChordRef.current = 0;
-  }, []);
+  };
 
   const toggle = () => {
     if (isPlaying) {
@@ -127,22 +116,48 @@ export default function ProgressionPlayer({
     }
   };
 
-  // Cleanup on unmount
+  // Run the beat scheduler while playing. scheduleBeat changes with BPM, beats per chord
+  // and the progression, so any of those restarts playback from the first chord, as
+  // before; the cleanup stops the scheduler on stop or unmount.
+  // Each (re)start resumes the audio contexts first, as the old start() did, so a
+  // context suspended mid-session (e.g. a mobile audio interruption) recovers on a
+  // tempo/pattern change. `cancelled` stops a stale run from starting an interval if
+  // playback stopped or restarted while the resume was pending.
   useEffect(() => {
-    return () => {
-      if (intervalRef.current) {
-        clearInterval(intervalRef.current);
+    if (!isPlaying) return;
+    let cancelled = false;
+    let id: ReturnType<typeof setInterval> | undefined;
+    const run = async () => {
+      await audioEngine.resume();
+      const ctx = getAudioContext();
+      if (ctx.state === 'suspended') {
+        await ctx.resume();
       }
+      if (cancelled) return;
+      nextBeatTimeRef.current = ctx.currentTime;
+      currentBeatRef.current = 0;
+      currentChordRef.current = 0;
+      id = setInterval(scheduleBeat, 25);
     };
-  }, []);
-
-  // Restart when BPM or progression changes while playing
-  useEffect(() => {
-    if (isPlaying) {
-      stop();
-      start();
-    }
-  }, [bpm, beatsPerChord, progression]);
+    // If a resume rejects, end up where main's stop() + failed start() left things:
+    // stopped and reset, so the button shows Play and the next Play works. Skipped when
+    // this run was already cancelled (stopped or superseded). The error is rethrown so it
+    // is still reported as an unhandled rejection, as on main.
+    run().catch((err) => {
+      if (!cancelled) {
+        setIsPlaying(false);
+        setCurrentBeat(0);
+        setCurrentChordIndex(0);
+        currentBeatRef.current = 0;
+        currentChordRef.current = 0;
+      }
+      throw err;
+    });
+    return () => {
+      cancelled = true;
+      if (id !== undefined) clearInterval(id);
+    };
+  }, [isPlaying, getAudioContext, scheduleBeat]);
 
   if (progression.length === 0) {
     return null;

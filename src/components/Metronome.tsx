@@ -56,7 +56,6 @@ export default function Metronome({ bpm, onBpmChange }: MetronomeProps) {
   const [volume, setVolume] = useState(0.5);
 
   const audioContextRef = useRef<AudioContext | null>(null);
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
   const nextBeatTimeRef = useRef<number>(0);
   const currentBeatRef = useRef<number>(0);
 
@@ -101,49 +100,42 @@ export default function Metronome({ bpm, onBpmChange }: MetronomeProps) {
     }
   }, [bpm, beatsPerMeasure, getAudioContext, playTone]);
 
-  const startMetronome = useCallback(() => {
-    const ctx = getAudioContext();
-    nextBeatTimeRef.current = ctx.currentTime;
-    currentBeatRef.current = 0;
-
-    intervalRef.current = setInterval(scheduleBeat, 25);
-    setIsPlaying(true);
-  }, [getAudioContext, scheduleBeat]);
-
-  const stopMetronome = useCallback(() => {
-    if (intervalRef.current) {
-      clearInterval(intervalRef.current);
-      intervalRef.current = null;
-    }
+  const stopMetronome = () => {
     setIsPlaying(false);
     setCurrentBeat(0);
     currentBeatRef.current = 0;
-  }, []);
+  };
 
   const toggleMetronome = () => {
     if (isPlaying) {
       stopMetronome();
     } else {
-      startMetronome();
+      // Create the AudioContext inside the click handler (user gesture), as before.
+      getAudioContext();
+      setIsPlaying(true);
     }
   };
 
-  // Cleanup on unmount
+  // Latest scheduleBeat, kept in a ref so the scheduler effect below can read it
+  // without depending on it (it changes with sound and volume too).
+  const scheduleBeatRef = useRef(scheduleBeat);
   useEffect(() => {
-    return () => {
-      if (intervalRef.current) {
-        clearInterval(intervalRef.current);
-      }
-    };
-  }, []);
+    scheduleBeatRef.current = scheduleBeat;
+  }, [scheduleBeat]);
 
-  // Restart metronome when BPM or beats per measure changes while playing
+  // Run the beat scheduler while playing. It (re)starts from beat 1 when playback starts
+  // or when BPM / beats per measure change, and the cleanup stops it on stop or unmount.
+  // The scheduler is snapshotted at (re)start, so sound/volume changes made while playing
+  // take effect on the next start, exactly as before this refactor.
   useEffect(() => {
-    if (isPlaying) {
-      stopMetronome();
-      startMetronome();
-    }
-  }, [bpm, beatsPerMeasure]);
+    if (!isPlaying) return;
+    const ctx = getAudioContext();
+    nextBeatTimeRef.current = ctx.currentTime;
+    currentBeatRef.current = 0;
+    const tick = scheduleBeatRef.current;
+    const id = setInterval(tick, 25);
+    return () => clearInterval(id);
+  }, [isPlaying, bpm, beatsPerMeasure, getAudioContext]);
 
   const handleBpmChange = (newBpm: number) => {
     onBpmChange(Math.min(240, Math.max(40, newBpm)));
