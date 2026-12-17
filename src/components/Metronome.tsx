@@ -116,16 +116,24 @@ export default function Metronome({ bpm, onBpmChange }: MetronomeProps) {
     }
   };
 
+  // Latest scheduleBeat, kept in a ref so the scheduler effect below can read it
+  // without depending on it (it changes with sound and volume too).
+  const scheduleBeatRef = useRef(scheduleBeat);
+  useEffect(() => {
+    scheduleBeatRef.current = scheduleBeat;
+  }, [scheduleBeat]);
+
   // Run the beat scheduler while playing. It (re)starts from beat 1 when playback starts
   // or when BPM / beats per measure change, and the cleanup stops it on stop or unmount.
-  // scheduleBeat is deliberately left out of the deps: including it would also restart
-  // the metronome on every sound/volume change, which the app has never done.
+  // The scheduler is snapshotted at (re)start, so sound/volume changes made while playing
+  // take effect on the next start, exactly as before this refactor.
   useEffect(() => {
     if (!isPlaying) return;
     const ctx = getAudioContext();
     nextBeatTimeRef.current = ctx.currentTime;
     currentBeatRef.current = 0;
-    const id = setInterval(scheduleBeat, 25);
+    const tick = scheduleBeatRef.current;
+    const id = setInterval(tick, 25);
     return () => clearInterval(id);
   }, [isPlaying, bpm, beatsPerMeasure, getAudioContext]);
 
