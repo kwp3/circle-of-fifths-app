@@ -13,10 +13,10 @@ Runs in the browser. No sign-up, nothing to install.
 - **Interactive circle of fifths.** The outer ring has the 12 major keys and the inner ring has their relative minors. Click any segment to select that key.
 - **Chords in the key.** Shows the seven diatonic chords with Roman numerals (I, ii, iii … vii°) and the notes in each chord.
 - **Guitar chord diagrams you can hear.** Click a chord to see its fingering (open and muted strings, colour-coded fingers 1 to 4) and press **Play** to hear it strummed.
-- **15 chord progressions.** Pop Anthem (I–V–vi–IV), Classic Rock, Metal, Pop Punk, Flamenco, Nashville Turnaround and more, spelled out in the selected key, with a chord diagram for each chord.
+- **15 chord progressions.** Pop Anthem (I–V–vi–IV), Classic Rock, Metal, Pop Punk, Flamenco, Nashville Turnaround and more, spelled out in the selected key, with a chord diagram where one is available (some extended chords, e.g. Am7 in A minor's Pop Hybrid, show "No diagram").
 - **Progression player.** Loops the progression with a click track. The first beat of each chord is accented and the chord sounds on it. Choose 2, 4 or 8 beats per chord, and follow the highlighted chord and beat.
-- **19 strumming patterns.** From Basic Down and Folk/Country to Reggae, Metal Gallop, a 3/4 Waltz and 16th-note rock, shown as a down / up / mute / rest grid with the beat counts (1 & 2 & …). Patterns are shown, not played.
-- **Metronome.** 40 to 240 BPM with a slider, ±5 buttons and 60/80/100/120/140 presets. 2, 3, 4, 6 or 8 beats per measure with an accented first beat. Click, Beep, Wood Block or Cowbell sounds, and a volume control. The progression player uses the same tempo.
+- **19 strumming patterns.** From Basic Down and Folk/Country to Reggae, Metal Gallop, a 3/4 Waltz and 16th-note rock, shown as a down / up / mute / rest grid. Patterns are shown, not played.
+- **Metronome.** 40 to 240 BPM with a slider, ±5 buttons and 60/80/100/120/140 presets. 2, 3, 4, 6 or 8 beats per measure with an accented first beat. Click, Beep, Wood Block or Cowbell sounds, and a volume control (sound and volume changes take effect the next time you start it). The progression player uses the same tempo.
 - **Built-in theory notes.** Short explanations of what the circle of fifths is, relative minors, and why some chord names use enharmonic spellings (for example, in G#m the V chord is written D#, not Eb).
 
 All sound is synthesized in the browser with the Web Audio API. There are no audio samples and no backend.
