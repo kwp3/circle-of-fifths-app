@@ -73,7 +73,7 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
 
   return (
     <div className="flex flex-col items-center">
-      <h2 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-gray-800 dark:text-gray-200">Circle of Fifths</h2>
+      <h2 className="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-gray-200">Circle of Fifths</h2>
       <svg
         viewBox="0 0 400 400"
         className="drop-shadow-lg w-full max-w-[300px] sm:max-w-[350px] md:max-w-[400px] h-auto"
@@ -192,11 +192,11 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
       <div className="mt-3 sm:mt-4 flex gap-4 sm:gap-6 text-xs sm:text-sm">
         <div className="flex items-center gap-2">
           <div className="w-3 h-3 sm:w-4 sm:h-4 rounded bg-blue-500"></div>
-          <span className="text-gray-700 dark:text-gray-300">Major</span>
+          <span className="text-gray-300">Major</span>
         </div>
         <div className="flex items-center gap-2">
           <div className="w-3 h-3 sm:w-4 sm:h-4 rounded bg-violet-500"></div>
-          <span className="text-gray-700 dark:text-gray-300">Minor</span>
+          <span className="text-gray-300">Minor</span>
         </div>
       </div>
 
