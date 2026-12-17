@@ -95,7 +95,7 @@ try {
 
     await selectKey(page, 'Ebm/D#m');
     assert.equal(await page.locator('h2').nth(1).innerText(), 'Key of D#m');
-    assert.equal(await diatonic(page), 'D#m Fdim F# G#m A#m B C#');
+    assert.equal(await diatonic(page), 'D#m E#dim F# G#m A#m B C#');
     await selectKey(page, 'Db');
     assert.equal(await page.locator('h2').nth(1).innerText(), 'Key of Db Major');
     assert.equal(await diatonic(page), 'Db Ebm Fm Gb Ab Bbm Cdim');
