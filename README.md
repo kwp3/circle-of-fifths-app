@@ -31,7 +31,7 @@ npm run dev     # start the dev server at http://localhost:3000
 npm run build   # production build
 npm run start   # serve the production build
 npm run lint    # ESLint
-npm run verify  # lint + build + headless behaviour check (needs Google Chrome)
+npm run verify  # lint + build + headless behaviour and 24-key spelling checks (needs Google Chrome)
 ```
 
 Contributors and coding agents: see [CLAUDE.md](CLAUDE.md) for how to verify changes and what not to change, and [docs/decisions.md](docs/decisions.md) for why things are the way they are.
@@ -62,7 +62,7 @@ src/
     chordDiagrams.ts        guitar chord fingerings
     audioEngine.ts          Web Audio chord synthesis
 public/                     static assets
-scripts/                    npm run verify and the headless behaviour check
+scripts/                    npm run verify and its headless behaviour and spelling checks
 docs/screenshot.png         the screenshot above
 docs/decisions.md           design decisions
 ```

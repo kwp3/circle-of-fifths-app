@@ -61,3 +61,17 @@ All Dependabot alerts were closed by moving `next` and `eslint-config-next` toge
   download; it drives the installed Chrome). Agents read `CLAUDE.md` first.
 - **Repo hygiene.** `.claude/settings.local.json` is no longer tracked; it, `next-env.d.ts`
   and `AGENTS.md` (written by `next dev` 16.5) are git-ignored.
+
+## Polish round 2 (2026-12)
+
+- **Spelling rule.** Diatonic chords use letter names: scale degree n takes the n-th letter
+  after the tonic's letter, so each key's seven chord roots use every letter A-G once, and
+  each triad's notes are the scale's root, third and fifth. So F# major's vii° and D#m's ii°
+  are E#dim (E#-G#-B), not Fdim, and C#, A#m in those keys contain E#. Diatonic chords in
+  progressions are spelled the same way; borrowed chords keep the sharp/flat rule above.
+  The chord detail text names the key as the heading does (D#m, F#). `scripts/spelling-check.mjs`
+  checks all 24 keys in the running app against these rules.
+- **Verify port.** `npm run verify` starts its own `next start` from the build it just made on
+  `VERIFY_PORT` (default 3123). If that port is in use it stops before building, with exit
+  code 1; it never tests a server it didn't start. It only runs checks once its own server
+  printed Ready and is still running.

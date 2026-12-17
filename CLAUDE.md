@@ -24,9 +24,12 @@ npm run verify
 
 This runs, in order, and stops at the first failure:
 
+0. a port check: if `VERIFY_PORT` (default 3123) is already in use, verify stops with exit code 1;
+   it never tests a server it didn't start,
 1. `npm run lint` with `--max-warnings=0` (must be 0 problems),
 2. `npm run build`,
-3. `scripts/behaviour-check.mjs` against `next start` on port 3123 (`VERIFY_PORT` to change).
+3. `scripts/behaviour-check.mjs` and then `scripts/spelling-check.mjs` (all 24 keys' diatonic
+   chord spelling) against its own `next start` of that build on `VERIFY_PORT`.
 
 The behaviour check drives headless Google Chrome through `playwright-core` (set
 `CHROME_PATH` to use another Chrome/Chromium binary). It instruments Web Audio and checks:
