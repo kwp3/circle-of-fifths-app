@@ -63,4 +63,4 @@ docs/screenshot.png         the screenshot above
 
 ## License
 
-License: TBD. There is no license file yet, so all rights are reserved for now.
+MIT — see [LICENSE](LICENSE)
