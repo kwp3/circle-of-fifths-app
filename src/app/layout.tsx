@@ -15,9 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Circle of Fifths - Guitar Practice App",
   description: "Interactive Circle of Fifths for guitar practice with chord progressions, strumming patterns, and metronome",
-  icons: {
-    icon: "/favicon.png",
-  },
+  // Icons come from the app/ file conventions: favicon.ico (16/32/48) and apple-icon.png (180).
 };
 
 export default function RootLayout({
