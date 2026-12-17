@@ -139,7 +139,20 @@ export default function ProgressionPlayer({
       currentChordRef.current = 0;
       id = setInterval(scheduleBeat, 25);
     };
-    run();
+    // If a resume rejects, end up where main's stop() + failed start() left things:
+    // stopped and reset, so the button shows Play and the next Play works. Skipped when
+    // this run was already cancelled (stopped or superseded). The error is rethrown so it
+    // is still reported as an unhandled rejection, as on main.
+    run().catch((err) => {
+      if (!cancelled) {
+        setIsPlaying(false);
+        setCurrentBeat(0);
+        setCurrentChordIndex(0);
+        currentBeatRef.current = 0;
+        currentChordRef.current = 0;
+      }
+      throw err;
+    });
     return () => {
       cancelled = true;
       if (id !== undefined) clearInterval(id);
