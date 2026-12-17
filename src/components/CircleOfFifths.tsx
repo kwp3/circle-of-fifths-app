@@ -20,6 +20,11 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
   const middleRadius = 130;
   const innerRadius = 80;
 
+  // Round SVG coordinates so the server render (Node) and the browser produce the same
+  // strings; unrounded Math.cos/Math.sin output can differ in the last digits between
+  // the two and cause a hydration mismatch. 0.01 of a 400-unit viewBox is invisible.
+  const r2 = (v: number) => Math.round(v * 100) / 100;
+
   const createArcPath = (
     startAngle: number,
     endAngle: number,
@@ -29,14 +34,14 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
     const startAngleRad = (startAngle - 90) * (Math.PI / 180);
     const endAngleRad = (endAngle - 90) * (Math.PI / 180);
 
-    const x1 = centerX + outerR * Math.cos(startAngleRad);
-    const y1 = centerY + outerR * Math.sin(startAngleRad);
-    const x2 = centerX + outerR * Math.cos(endAngleRad);
-    const y2 = centerY + outerR * Math.sin(endAngleRad);
-    const x3 = centerX + innerR * Math.cos(endAngleRad);
-    const y3 = centerY + innerR * Math.sin(endAngleRad);
-    const x4 = centerX + innerR * Math.cos(startAngleRad);
-    const y4 = centerY + innerR * Math.sin(startAngleRad);
+    const x1 = r2(centerX + outerR * Math.cos(startAngleRad));
+    const y1 = r2(centerY + outerR * Math.sin(startAngleRad));
+    const x2 = r2(centerX + outerR * Math.cos(endAngleRad));
+    const y2 = r2(centerY + outerR * Math.sin(endAngleRad));
+    const x3 = r2(centerX + innerR * Math.cos(endAngleRad));
+    const y3 = r2(centerY + innerR * Math.sin(endAngleRad));
+    const x4 = r2(centerX + innerR * Math.cos(startAngleRad));
+    const y4 = r2(centerY + innerR * Math.sin(startAngleRad));
 
     const largeArc = endAngle - startAngle > 180 ? 1 : 0;
 
@@ -46,8 +51,8 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
   const getTextPosition = (index: number, radius: number) => {
     const angle = (index * 30 - 90) * (Math.PI / 180);
     return {
-      x: centerX + radius * Math.cos(angle),
-      y: centerY + radius * Math.sin(angle),
+      x: r2(centerX + radius * Math.cos(angle)),
+      y: r2(centerY + radius * Math.sin(angle)),
     };
   };
 
