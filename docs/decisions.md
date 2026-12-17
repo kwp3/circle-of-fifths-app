@@ -73,5 +73,8 @@ All Dependabot alerts were closed by moving `next` and `eslint-config-next` toge
   checks all 24 keys in the running app against these rules.
 - **Verify port.** `npm run verify` starts its own `next start` from the build it just made on
   `VERIFY_PORT` (default 3123). If that port is in use it stops before building, with exit
-  code 1; it never tests a server it didn't start. It only runs checks once its own server
-  printed Ready and is still running.
+  code 1; it never tests a server it didn't start. Its server listens on 127.0.0.1 only and every
+  check uses that same URL. Before the checks, after each one and just before passing, it proves
+  ownership (this checkout's BUILD_ID manifest is served byte-for-byte, a made-up build ID 404s,
+  and no other process is listening on the port) and fails with "not our server" otherwise.
+  Checks run as async child processes, so if its server dies mid-check verify fails at once.
