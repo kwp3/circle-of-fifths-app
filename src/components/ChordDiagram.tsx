@@ -1,6 +1,6 @@
 'use client';
 
-import { ChordDiagram as ChordDiagramType, getChordDiagram } from '@/lib/chordDiagrams';
+import { getChordDiagram } from '@/lib/chordDiagrams';
 
 interface ChordDiagramProps {
   chordName: string;
@@ -44,7 +44,6 @@ export default function ChordDiagram({ chordName, size = 'md' }: ChordDiagramPro
   const fretboardHeight = numFrets * config.fretHeight;
 
   // Find the display frets (normalize to start from baseFret)
-  const minFret = Math.min(...diagram.frets.filter(f => f > 0));
   const displayBaseFret = diagram.baseFret > 1 ? diagram.baseFret : 1;
   const isOpenChord = displayBaseFret === 1;
 

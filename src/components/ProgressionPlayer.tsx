@@ -20,7 +20,6 @@ export default function ProgressionPlayer({
   const [currentBeat, setCurrentBeat] = useState(0);
 
   const audioContextRef = useRef<AudioContext | null>(null);
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
   const nextBeatTimeRef = useRef<number>(0);
   const currentBeatRef = useRef<number>(0);
   const currentChordRef = useRef<number>(0);
@@ -92,32 +91,22 @@ export default function ProgressionPlayer({
     }
   }, [bpm, beatsPerChord, progression, getAudioContext, playClick, playChord]);
 
-  const start = useCallback(async () => {
+  const start = async () => {
     await audioEngine.resume();
     const ctx = getAudioContext();
     if (ctx.state === 'suspended') {
       await ctx.resume();
     }
-
-    nextBeatTimeRef.current = ctx.currentTime;
-    currentBeatRef.current = 0;
-    currentChordRef.current = 0;
-
-    intervalRef.current = setInterval(scheduleBeat, 25);
     setIsPlaying(true);
-  }, [getAudioContext, scheduleBeat]);
+  };
 
-  const stop = useCallback(() => {
-    if (intervalRef.current) {
-      clearInterval(intervalRef.current);
-      intervalRef.current = null;
-    }
+  const stop = () => {
     setIsPlaying(false);
     setCurrentBeat(0);
     setCurrentChordIndex(0);
     currentBeatRef.current = 0;
     currentChordRef.current = 0;
-  }, []);
+  };
 
   const toggle = () => {
     if (isPlaying) {
@@ -127,22 +116,18 @@ export default function ProgressionPlayer({
     }
   };
 
-  // Cleanup on unmount
+  // Run the beat scheduler while playing. scheduleBeat changes with BPM, beats per chord
+  // and the progression, so any of those restarts playback from the first chord, as
+  // before; the cleanup stops the scheduler on stop or unmount.
   useEffect(() => {
-    return () => {
-      if (intervalRef.current) {
-        clearInterval(intervalRef.current);
-      }
-    };
-  }, []);
-
-  // Restart when BPM or progression changes while playing
-  useEffect(() => {
-    if (isPlaying) {
-      stop();
-      start();
-    }
-  }, [bpm, beatsPerChord, progression]);
+    if (!isPlaying) return;
+    const ctx = getAudioContext();
+    nextBeatTimeRef.current = ctx.currentTime;
+    currentBeatRef.current = 0;
+    currentChordRef.current = 0;
+    const id = setInterval(scheduleBeat, 25);
+    return () => clearInterval(id);
+  }, [isPlaying, getAudioContext, scheduleBeat]);
 
   if (progression.length === 0) {
     return null;

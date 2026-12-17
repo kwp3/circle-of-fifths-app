@@ -64,7 +64,7 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
       : `hsl(${hue}, 60%, 75%)`;
   };
 
-  const isKeySelected = (note: string, isMinor: boolean) => {
+  const isKeySelected = (note: string) => {
     if (!selectedKey) return false;
     const normalizedNote = note.split('/')[0];
     const normalizedSelected = selectedKey.split('/')[0];
@@ -83,7 +83,7 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
           const startAngle = index * 30 - 15;
           const endAngle = startAngle + 30;
           const isHovered = hoveredSegment === index && hoveredRing === 'major';
-          const isSelected = isKeySelected(note, false);
+          const isSelected = isKeySelected(note);
           const textPos = getTextPosition(index, (outerRadius + middleRadius) / 2);
 
           return (
@@ -124,7 +124,7 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
           const startAngle = index * 30 - 15;
           const endAngle = startAngle + 30;
           const isHovered = hoveredSegment === index && hoveredRing === 'minor';
-          const isSelected = isKeySelected(note, true);
+          const isSelected = isKeySelected(note);
           const textPos = getTextPosition(index, (middleRadius + innerRadius) / 2);
 
           return (
@@ -221,7 +221,7 @@ export default function CircleOfFifths({ selectedKey, onKeySelect }: CircleOfFif
           <span className="text-slate-300">Note on chord names:</span> Some chord names may look different
           than expected due to <span className="text-slate-300">enharmonic equivalents</span> - notes that
           sound the same but have different names (like D# and Eb). For example, in G#m the V chord is D#
-          (a perfect fifth above G#), even though you might expect to see Eb. Both are correct - they're the
+          (a perfect fifth above G#), even though you might expect to see Eb. Both are correct - they&apos;re the
           same pitch spelled differently.
         </p>
       </div>

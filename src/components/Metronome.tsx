@@ -56,7 +56,6 @@ export default function Metronome({ bpm, onBpmChange }: MetronomeProps) {
   const [volume, setVolume] = useState(0.5);
 
   const audioContextRef = useRef<AudioContext | null>(null);
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
   const nextBeatTimeRef = useRef<number>(0);
   const currentBeatRef = useRef<number>(0);
 
@@ -101,49 +100,34 @@ export default function Metronome({ bpm, onBpmChange }: MetronomeProps) {
     }
   }, [bpm, beatsPerMeasure, getAudioContext, playTone]);
 
-  const startMetronome = useCallback(() => {
-    const ctx = getAudioContext();
-    nextBeatTimeRef.current = ctx.currentTime;
-    currentBeatRef.current = 0;
-
-    intervalRef.current = setInterval(scheduleBeat, 25);
-    setIsPlaying(true);
-  }, [getAudioContext, scheduleBeat]);
-
-  const stopMetronome = useCallback(() => {
-    if (intervalRef.current) {
-      clearInterval(intervalRef.current);
-      intervalRef.current = null;
-    }
+  const stopMetronome = () => {
     setIsPlaying(false);
     setCurrentBeat(0);
     currentBeatRef.current = 0;
-  }, []);
+  };
 
   const toggleMetronome = () => {
     if (isPlaying) {
       stopMetronome();
     } else {
-      startMetronome();
+      // Create the AudioContext inside the click handler (user gesture), as before.
+      getAudioContext();
+      setIsPlaying(true);
     }
   };
 
-  // Cleanup on unmount
+  // Run the beat scheduler while playing. It (re)starts from beat 1 when playback starts
+  // or when BPM / beats per measure change, and the cleanup stops it on stop or unmount.
+  // scheduleBeat is deliberately left out of the deps: including it would also restart
+  // the metronome on every sound/volume change, which the app has never done.
   useEffect(() => {
-    return () => {
-      if (intervalRef.current) {
-        clearInterval(intervalRef.current);
-      }
-    };
-  }, []);
-
-  // Restart metronome when BPM or beats per measure changes while playing
-  useEffect(() => {
-    if (isPlaying) {
-      stopMetronome();
-      startMetronome();
-    }
-  }, [bpm, beatsPerMeasure]);
+    if (!isPlaying) return;
+    const ctx = getAudioContext();
+    nextBeatTimeRef.current = ctx.currentTime;
+    currentBeatRef.current = 0;
+    const id = setInterval(scheduleBeat, 25);
+    return () => clearInterval(id);
+  }, [isPlaying, bpm, beatsPerMeasure, getAudioContext]);
 
   const handleBpmChange = (newBpm: number) => {
     onBpmChange(Math.min(240, Math.max(40, newBpm)));
