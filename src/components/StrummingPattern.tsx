@@ -190,8 +190,15 @@ export default function StrummingPattern() {
           {selectedPattern.pattern.map((stroke, index) => {
             const display = getStrokeDisplay(stroke);
             const isHighlighted = highlightedBeat === index;
-            const beatNumber = index + 1;
-            const isDownbeat = index % 2 === 0;
+            // Count in the pattern's own subdivision: 8 cells in 4/4 (or 6 in 3/4) are eighths
+            // (1 & 2 & ...), 16 cells in 4/4 are sixteenths (1 e & a 2 e & a ...).
+            const beatsPerBar = parseInt(selectedPattern.timeSignature, 10);
+            const cellsPerBeat = selectedPattern.pattern.length / beatsPerBar;
+            const isDownbeat = index % cellsPerBeat === 0;
+            const subLabels = cellsPerBeat === 4 ? ['e', '&', 'a'] : ['&'];
+            const countLabel = isDownbeat
+              ? Math.floor(index / cellsPerBeat) + 1
+              : subLabels[(index % cellsPerBeat) - 1];
 
             return (
               <div
@@ -206,7 +213,7 @@ export default function StrummingPattern() {
                   {display.symbol}
                 </span>
                 <span className={`text-[10px] sm:text-xs mt-0.5 sm:mt-1 ${isDownbeat ? 'text-slate-300' : 'text-slate-500'}`}>
-                  {isDownbeat ? Math.floor(beatNumber / 2) + 1 : '&'}
+                  {countLabel}
                 </span>
               </div>
             );
