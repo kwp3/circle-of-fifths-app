@@ -119,14 +119,31 @@ export default function ProgressionPlayer({
   // Run the beat scheduler while playing. scheduleBeat changes with BPM, beats per chord
   // and the progression, so any of those restarts playback from the first chord, as
   // before; the cleanup stops the scheduler on stop or unmount.
+  // Each (re)start resumes the audio contexts first, as the old start() did, so a
+  // context suspended mid-session (e.g. a mobile audio interruption) recovers on a
+  // tempo/pattern change. `cancelled` stops a stale run from starting an interval if
+  // playback stopped or restarted while the resume was pending.
   useEffect(() => {
     if (!isPlaying) return;
-    const ctx = getAudioContext();
-    nextBeatTimeRef.current = ctx.currentTime;
-    currentBeatRef.current = 0;
-    currentChordRef.current = 0;
-    const id = setInterval(scheduleBeat, 25);
-    return () => clearInterval(id);
+    let cancelled = false;
+    let id: ReturnType<typeof setInterval> | undefined;
+    const run = async () => {
+      await audioEngine.resume();
+      const ctx = getAudioContext();
+      if (ctx.state === 'suspended') {
+        await ctx.resume();
+      }
+      if (cancelled) return;
+      nextBeatTimeRef.current = ctx.currentTime;
+      currentBeatRef.current = 0;
+      currentChordRef.current = 0;
+      id = setInterval(scheduleBeat, 25);
+    };
+    run();
+    return () => {
+      cancelled = true;
+      if (id !== undefined) clearInterval(id);
+    };
   }, [isPlaying, getAudioContext, scheduleBeat]);
 
   if (progression.length === 0) {
