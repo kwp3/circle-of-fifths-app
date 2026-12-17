@@ -63,4 +63,4 @@ docs/screenshot.png         the screenshot above
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+MIT. See [LICENSE](LICENSE).
