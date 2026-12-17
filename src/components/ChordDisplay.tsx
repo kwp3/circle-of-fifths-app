@@ -79,7 +79,7 @@ export default function ChordDisplay({ selectedKey, isMinor }: ChordDisplayProps
                 </button>
               </div>
               <p className="text-slate-400 text-xs sm:text-sm mb-2">
-                {chords[selectedChord].numeral} chord in {selectedKey} {isMinor ? '' : 'Major'}
+                {chords[selectedChord].numeral} chord in {getKeyDisplayName(selectedKey)} {isMinor ? '' : 'Major'}
               </p>
               <div className="text-slate-300 text-sm">
                 <span className="text-slate-400 text-xs sm:text-sm">Notes: </span>

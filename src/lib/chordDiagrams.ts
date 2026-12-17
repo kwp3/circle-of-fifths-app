@@ -136,6 +136,7 @@ export function getChordDiagram(chordName: string): ChordDiagram | null {
     'Gb': 'F#', 'F#': 'Gb',
     'Ab': 'G#', 'G#': 'Ab',
     'Bb': 'A#', 'A#': 'Bb',
+    'E#': 'F',
   };
 
   // Try to find equivalent

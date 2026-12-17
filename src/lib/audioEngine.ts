@@ -20,6 +20,8 @@ const NOTE_FREQUENCIES: Record<string, number> = {
   'Gb': 369.99,
   'Ab': 415.30,
   'Bb': 466.16,
+  // E# appears in F# major and D#m (letter-name spelling)
+  'E#': 349.23,
 };
 
 // Get frequency for a note, with octave adjustment

@@ -71,16 +71,29 @@ function getRootNote(key: string): string {
   return isMinor ? normalized.slice(0, -1) : normalized;
 }
 
-// Get scale notes for a given key
+// Letter-name spelling: scale degree n uses the n-th letter after the tonic's letter, so
+// every scale uses each letter A-G exactly once (F# major and D#m have E#, not F).
+const LETTERS = ['C', 'D', 'E', 'F', 'G', 'A', 'B'];
+const LETTER_PITCHES = [0, 2, 4, 5, 7, 9, 11];
+
+// Name a pitch class (0-11) with the given letter plus the accidental it needs.
+function spellWithLetter(letterIndex: number, pitch: number): string {
+  let offset = (((pitch - LETTER_PITCHES[letterIndex]) % 12) + 12) % 12;
+  if (offset > 6) offset -= 12;
+  return LETTERS[letterIndex] + (offset >= 0 ? '#'.repeat(offset) : 'b'.repeat(-offset));
+}
+
+// Get scale notes for a given key, spelled with the key's letter names
 export function getScaleNotes(key: string, isMinor: boolean): string[] {
   const root = getRootNote(key);
   const rootIndex = CHROMATIC_NOTES.indexOf(root);
   if (rootIndex === -1) return [];
+  const displayName = getKeyDisplayName(key);
+  const tonic = isMinor ? displayName.replace(/m$/, '') : displayName;
+  const tonicLetter = LETTERS.indexOf(tonic[0]);
   const intervals = isMinor ? MINOR_SCALE_INTERVALS : MAJOR_SCALE_INTERVALS;
-  return intervals.map(interval => {
-    const noteIndex = (rootIndex + interval) % 12;
-    return CHROMATIC_NOTES[noteIndex];
-  });
+  return intervals.map((interval, degree) =>
+    spellWithLetter((tonicLetter + degree) % 7, (rootIndex + interval) % 12));
 }
 
 // Get the notes that make up a chord
@@ -125,15 +138,14 @@ export function getDiatonicChords(key: string, isMinor: boolean): {
   quality: string;
 }[] {
   const scaleNotes = getScaleNotes(key, isMinor);
-  const flats = usesFlats(key, isMinor);
   const qualities = isMinor ? MINOR_CHORD_QUALITIES : MAJOR_CHORD_QUALITIES;
   const numerals = isMinor ? MINOR_NUMERALS : MAJOR_NUMERALS;
 
+  // Triads are stacked thirds of the scale, so chord tones keep the key's letter names.
   return scaleNotes.map((note, index) => {
     const quality = qualities[index];
-    const chordName = spell(note, flats) + quality;
-    const notes = getChordNotes(note, quality).map(n => spell(n, flats));
-    return { numeral: numerals[index], chord: chordName, notes, quality };
+    const notes = [scaleNotes[index], scaleNotes[(index + 2) % 7], scaleNotes[(index + 4) % 7]];
+    return { numeral: numerals[index], chord: note + quality, notes, quality };
   });
 }
 
@@ -323,6 +335,8 @@ export function getProgression(
 
   if (rootIndex === -1) return [];
   const flats = usesFlats(key, isMinor);
+  const intervals = isMinor ? MINOR_SCALE_INTERVALS : MAJOR_SCALE_INTERVALS;
+  const diatonic = getDiatonicChords(key, isMinor);
 
   return pattern.chords.map(chordDef => {
     const noteIndex = (rootIndex + chordDef.semitones) % 12;
@@ -346,6 +360,13 @@ export function getProgression(
       }
     }
 
+    // A diatonic chord is named and spelled exactly as in the key's chord list.
+    const degree = intervals.indexOf(chordDef.semitones);
+    if (degree !== -1 && diatonic[degree].quality === quality) {
+      return { numeral, chord: diatonic[degree].chord, notes: diatonic[degree].notes };
+    }
+
+    // Borrowed / chromatic chords keep the key's sharp-or-flat spelling.
     const chordName = spell(chordRoot, flats) + quality;
     const notes = getChordNotes(chordRoot, quality).map(n => spell(n, flats));
 
