@@ -12,6 +12,37 @@ const ENHARMONIC_MAP: Record<string, string> = {
   'Ebm/D#m': 'D#m',
 };
 
+// Keys written with flats. Every other key, including F#/Gb (shown as F#) and
+// Ebm/D#m (shown as D#m), is written with sharps, matching CHROMATIC_NOTES.
+const FLAT_MAJOR_KEYS = ['F', 'Bb', 'Eb', 'Ab', 'Db'];
+const FLAT_MINOR_KEYS = ['Dm', 'Gm', 'Cm', 'Fm', 'Bbm'];
+
+const SHARP_TO_FLAT: Record<string, string> = {
+  'C#': 'Db',
+  'D#': 'Eb',
+  'F#': 'Gb',
+  'G#': 'Ab',
+  'A#': 'Bb',
+};
+
+// Whether chords in this key are spelled with flats (key as passed from the circle).
+export function usesFlats(key: string, isMinor: boolean): boolean {
+  const baseKey = key.split('/')[0];
+  return isMinor ? FLAT_MINOR_KEYS.includes(baseKey) : FLAT_MAJOR_KEYS.includes(baseKey);
+}
+
+// Spell a sharp note name as a flat when the key uses flats.
+function spell(note: string, flats: boolean): string {
+  return flats ? SHARP_TO_FLAT[note] || note : note;
+}
+
+// The key name to show in headings, spelled the same way as its chords:
+// 'F#/Gb' -> 'F#', 'Ebm/D#m' -> 'D#m', everything else unchanged.
+export function getKeyDisplayName(key: string): string {
+  if (key === 'Ebm/D#m') return 'D#m';
+  return key.split('/')[0];
+}
+
 // Scale intervals (semitones from root)
 const MAJOR_SCALE_INTERVALS = [0, 2, 4, 5, 7, 9, 11];
 const MINOR_SCALE_INTERVALS = [0, 2, 3, 5, 7, 8, 10];
@@ -94,13 +125,14 @@ export function getDiatonicChords(key: string, isMinor: boolean): {
   quality: string;
 }[] {
   const scaleNotes = getScaleNotes(key, isMinor);
+  const flats = usesFlats(key, isMinor);
   const qualities = isMinor ? MINOR_CHORD_QUALITIES : MAJOR_CHORD_QUALITIES;
   const numerals = isMinor ? MINOR_NUMERALS : MAJOR_NUMERALS;
 
   return scaleNotes.map((note, index) => {
     const quality = qualities[index];
-    const chordName = note + quality;
-    const notes = getChordNotes(note, quality);
+    const chordName = spell(note, flats) + quality;
+    const notes = getChordNotes(note, quality).map(n => spell(n, flats));
     return { numeral: numerals[index], chord: chordName, notes, quality };
   });
 }
@@ -290,6 +322,7 @@ export function getProgression(
   const rootIndex = CHROMATIC_NOTES.indexOf(root);
 
   if (rootIndex === -1) return [];
+  const flats = usesFlats(key, isMinor);
 
   return pattern.chords.map(chordDef => {
     const noteIndex = (rootIndex + chordDef.semitones) % 12;
@@ -313,8 +346,8 @@ export function getProgression(
       }
     }
 
-    const chordName = chordRoot + quality;
-    const notes = getChordNotes(chordRoot, quality);
+    const chordName = spell(chordRoot, flats) + quality;
+    const notes = getChordNotes(chordRoot, quality).map(n => spell(n, flats));
 
     return {
       numeral,

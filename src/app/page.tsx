@@ -7,7 +7,7 @@ import ProgressionDisplay from '@/components/ProgressionDisplay';
 import ProgressionPlayer from '@/components/ProgressionPlayer';
 import StrummingPattern from '@/components/StrummingPattern';
 import Metronome from '@/components/Metronome';
-import { PROGRESSION_PATTERNS, getProgression, ProgressionPattern } from '@/lib/musicTheory';
+import { PROGRESSION_PATTERNS, getProgression, getKeyDisplayName, ProgressionPattern } from '@/lib/musicTheory';
 
 export default function Home() {
   const [selectedKey, setSelectedKey] = useState<string | null>(null);
@@ -51,7 +51,7 @@ export default function Home() {
             {selectedKey ? (
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-white">
-                  Key of {selectedKey} {isMinor ? '' : 'Major'}
+                  Key of {getKeyDisplayName(selectedKey)} {isMinor ? '' : 'Major'}
                 </h2>
                 <ChordDisplay selectedKey={selectedKey} isMinor={isMinor} />
 

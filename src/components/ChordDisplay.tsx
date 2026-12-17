@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { getDiatonicChords } from '@/lib/musicTheory';
+import { getDiatonicChords, getKeyDisplayName } from '@/lib/musicTheory';
 import { getChordDiagram } from '@/lib/chordDiagrams';
 import { audioEngine } from '@/lib/audioEngine';
 import ChordDiagram from './ChordDiagram';
@@ -31,7 +31,7 @@ export default function ChordDisplay({ selectedKey, isMinor }: ChordDisplayProps
   return (
     <div>
       <h3 className="text-base sm:text-lg font-semibold text-white mb-2 sm:mb-3">
-        Chords in {selectedKey} {isMinor ? '' : 'Major'}
+        Chords in {getKeyDisplayName(selectedKey)} {isMinor ? '' : 'Major'}
       </h3>
 
       {/* Chord grid */}

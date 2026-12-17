@@ -14,6 +14,12 @@ const NOTE_FREQUENCIES: Record<string, number> = {
   'A': 440.00,
   'A#': 466.16,
   'B': 493.88,
+  // Flat spellings (keys like F, Bb, Eb, Ab, Db and their relative minors)
+  'Db': 277.18,
+  'Eb': 311.13,
+  'Gb': 369.99,
+  'Ab': 415.30,
+  'Bb': 466.16,
 };
 
 // Get frequency for a note, with octave adjustment
