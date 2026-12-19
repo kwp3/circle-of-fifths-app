@@ -96,6 +96,13 @@ row. Major keys are unchanged (`scripts/progression-major-baseline.json`, record
 Natural minor only: no harmonic-minor V (it would need double sharps, e.g. F## in D#m's A#),
 so dominant-flavoured steps use v.
 
+**The one exception: i7.** Pop Hybrid's i7 step (e.g. Am7 in A minor) is the only step in any
+minor pattern that is not one of the seven triads listed under the key's "Chords in" row. It
+is kept on purpose: it is the key's own i chord plus its natural-minor 7th, so every note is in
+the key; it mirrors the major pattern's I7 slot; and the existing behaviour check
+(scripts/behaviour-check.mjs) requires Am7 in A minor Pop Hybrid. progression-check.mjs$nlallows it only as the tonic m7 spelled from the key. Ken may switch it to a plain i later as a
+separate change (that would also mean updating the behaviour check with his approval).
+
 | Pattern | Major (unchanged) | Minor | Why |
 | --- | --- | --- | --- |
 | Pop Anthem | I–V–vi–IV | i–VI–III–VII | The usual minor form: the same four chords as the relative major's I–V–vi–IV, started on the minor tonic. |
@@ -117,5 +124,7 @@ so dominant-flavoured steps use v.
 `scripts/progression-check.mjs` (run by `npm run verify`) checks all 12 minor keys x 15
 patterns in the running app against music theory computed in the script, checks diagram fret
 shapes and sounded audio against the chord notes, and compares all 12 major keys with the
-baseline. It fails on 8f7f41e. The old minor output also used C#7/D#7/C7 shapes with a missing
+baseline. It fails on 8f7f41e. It reads the fret shapes from the real
+`src/lib/chordDiagrams.ts`, compiled in memory with the project's TypeScript, so it runs on Node 20
+(which cannot import `.ts` files) without a new dependency. The old minor output also used C#7/D#7/C7 shapes with a missing
 note in Pop Crossover; minor keys no longer use those chords (major keys are unchanged).

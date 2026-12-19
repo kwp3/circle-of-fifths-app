@@ -70,13 +70,20 @@ function expected(scale, numeral) {
   return { chord: scale[d] + MINOR_QUALITY[d], notes: [scale[d], scale[(d + 2) % 7], scale[(d + 4) % 7]] };
 }
 
-// The app's fret shapes, which are both the diagram and what the player sounds. Node loads the
-// .ts file by stripping types; silence only its "module type not specified" notice.
-process.removeAllListeners('warning');
-process.on('warning', (w) => { if (w.code !== 'MODULE_TYPELESS_PACKAGE_JSON') console.warn(w); });
+// The app's fret shapes, which are both the diagram and what the player sounds: the real
+// src/lib/chordDiagrams.ts, compiled here with the project's own TypeScript (a devDependency
+// already) and imported from memory, so it runs on Node 20 (no .ts loading) and tests the exact
+// getChordDiagram the components call. The file has no imports, so it compiles on its own.
 let getChordDiagram = null;
 if (!writeBaseline) {
-  ({ getChordDiagram } = await import(new URL('../src/lib/chordDiagrams.ts', import.meta.url)));
+  const { default: ts } = await import('typescript');
+  const src = readFileSync(fileURLToPath(new URL('../src/lib/chordDiagrams.ts', import.meta.url)), 'utf8');
+  const { outputText } = ts.transpileModule(src, {
+    compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
+    fileName: 'chordDiagrams.ts',
+  });
+  ({ getChordDiagram } = await import('data:text/javascript;base64,' + Buffer.from(outputText).toString('base64')));
+  if (typeof getChordDiagram !== 'function') throw new Error('chordDiagrams.ts did not export getChordDiagram');
 }
 const STRING_PITCH = [4, 9, 2, 7, 11, 4]; // E A D G B E
 const fretPitches = (frets) =>
