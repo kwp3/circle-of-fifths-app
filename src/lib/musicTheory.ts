@@ -324,6 +324,56 @@ export const PROGRESSION_PATTERNS: ProgressionPattern[] = [
   },
 ];
 
+// Minor-key version of each pattern, keyed by pattern name. Edit here to change what a
+// pattern plays in minor keys. Every step is a chord of the key's natural minor scale:
+//   i  ii°  III  iv  v  VI  VII   (the key's own 7 chords, as in its chord list)
+//   i7                           (the tonic minor seventh, e.g. Am7; still diatonic)
+// No harmonic-minor V, so no double sharps. Reasons for each choice: docs/decisions.md.
+// Major keys ignore this table and use PROGRESSION_PATTERNS as written.
+export const MINOR_PROGRESSIONS: Record<string, string[]> = {
+  'Pop Anthem':           ['i', 'VI', 'III', 'VII'],
+  'Classic Rock':         ['i', 'iv', 'v', 'i'],
+  'Metal':                ['i', 'VI', 'VII', 'i'],
+  'Rock Ballad':          ['i', 'III', 'iv', 'v'],
+  'Pop Punk':             ['VI', 'iv', 'i', 'v'],
+  'Cinematic':            ['i', 'III', 'VI', 'iv'],
+  'Pop Hybrid':           ['i', 'v', 'VI', 'i7', 'VI', 'iv', 'i'],
+  'Pop Crossover':        ['i', 'III', 'VI', 'iv', 'i'],
+  'Aeolian Modal':        ['i', 'VI', 'III', 'VII'],
+  'Ballad':               ['i', 'VII', 'iv', 'i'],
+  'Modal Rock':           ['i', 'III', 'iv', 'VII', 'i'],
+  'Mixolydian Rock':      ['i', 'v', 'i', 'v', 'VII', 'iv', 'VII', 'iv'],
+  'Flamenco':             ['i', 'VII', 'VI', 'v'],
+  'Country Classic':      ['i', 'VI', 'iv', 'v'],
+  'Nashville Turnaround': ['iv', 'v', 'i'],
+};
+
+// The numerals shown under a pattern's name: the minor steps in a minor key.
+export function getProgressionDescription(pattern: ProgressionPattern, isMinor: boolean): string {
+  const minor = isMinor ? MINOR_PROGRESSIONS[pattern.name] : undefined;
+  return minor ? minor.join(' – ') : pattern.description;
+}
+
+// A minor key's progression: each step is taken from the key's diatonic chords, so it is
+// named and spelled exactly as in the key's chord list.
+function getMinorProgression(
+  key: string,
+  steps: string[]
+): { numeral: string; chord: string; notes: string[] }[] {
+  const diatonic = getDiatonicChords(key, true);
+  if (diatonic.length !== 7) return [];
+  const scale = diatonic.map(c => c.notes[0]);
+  return steps.map(numeral => {
+    if (numeral === 'i7') {
+      return { numeral, chord: diatonic[0].chord + '7', notes: [scale[0], scale[2], scale[4], scale[6]] };
+    }
+    const degree = MINOR_NUMERALS.indexOf(numeral);
+    if (degree === -1) throw new Error(`Unknown minor progression step "${numeral}"`);
+    const { chord, notes } = diatonic[degree];
+    return { numeral, chord, notes };
+  });
+}
+
 // Get chord progression for a specific pattern and key
 export function getProgression(
   key: string,
@@ -334,31 +384,21 @@ export function getProgression(
   const rootIndex = CHROMATIC_NOTES.indexOf(root);
 
   if (rootIndex === -1) return [];
-  const flats = usesFlats(key, isMinor);
-  const intervals = isMinor ? MINOR_SCALE_INTERVALS : MAJOR_SCALE_INTERVALS;
-  const diatonic = getDiatonicChords(key, isMinor);
+  if (isMinor) {
+    const steps = MINOR_PROGRESSIONS[pattern.name];
+    if (!steps) throw new Error(`No minor version of the "${pattern.name}" progression`);
+    return getMinorProgression(key, steps);
+  }
+  const flats = usesFlats(key, false);
+  const intervals = MAJOR_SCALE_INTERVALS;
+  const diatonic = getDiatonicChords(key, false);
 
   return pattern.chords.map(chordDef => {
     const noteIndex = (rootIndex + chordDef.semitones) % 12;
     const chordRoot = CHROMATIC_NOTES[noteIndex];
 
-    // If user selected a minor key and this chord is the tonic (semitones: 0),
-    // adjust the quality to match the key's tonality
-    let quality = chordDef.quality;
-    let numeral = chordDef.numeral;
-
-    if (isMinor && chordDef.semitones === 0) {
-      // Convert major I to minor i
-      if (chordDef.quality === '') {
-        quality = 'm';
-        numeral = numeral.toLowerCase(); // I -> i
-      }
-      // Convert I7 to i7 (minor 7th)
-      else if (chordDef.quality === '7') {
-        quality = 'm7';
-        numeral = numeral.toLowerCase();
-      }
-    }
+    const quality = chordDef.quality;
+    const numeral = chordDef.numeral;
 
     // A diatonic chord is named and spelled exactly as in the key's chord list.
     const degree = intervals.indexOf(chordDef.semitones);

@@ -1,0 +1,1082 @@
+{
+  "C | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:C(C-E-G) V:G(G-B-D) vi:Am(A-C-E) IV:F(F-A-C)",
+    "player": "I:C V:G vi:Am IV:F",
+    "diagrams": "C/I G/V Am/vi F/IV"
+  },
+  "C | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:C(C-E-G) IV:F(F-A-C) V:G(G-B-D) I:C(C-E-G)",
+    "player": "I:C IV:F V:G I:C",
+    "diagrams": "C/I F/IV G/V"
+  },
+  "C | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Cm(C-D#-G) bII:C#(C#-F-G#) bIII:D#(D#-G-A#) bVII:A#(A#-D-F)",
+    "player": "i:Cm bII:C# bIII:D# bVII:A#",
+    "diagrams": "Cm/i C#/bII D#/bIII A#/bVII"
+  },
+  "C | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:C(C-E-G) iii:Em(E-G-B) IV:F(F-A-C) V:G(G-B-D)",
+    "player": "I:C iii:Em IV:F V:G",
+    "diagrams": "C/I Em/iii F/IV G/V"
+  },
+  "C | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Am(A-C-E) IV:F(F-A-C) I:C(C-E-G) V:G(G-B-D)",
+    "player": "vi:Am IV:F I:C V:G",
+    "diagrams": "Am/vi F/IV C/I G/V"
+  },
+  "C | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:C(C-E-G) III:E(E-G#-B) IV:F(F-A-C) iv:Fm(F-G#-C)",
+    "player": "I:C III:E IV:F iv:Fm",
+    "diagrams": "C/I E/III F/IV Fm/iv"
+  },
+  "C | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:C(C-E-G) V:G(G-B-D) vi:Am(A-C-E) I7:C7(C-E-G-A#) IV:F(F-A-C) iv:Fm(F-G#-C) I:C(C-E-G)",
+    "player": "I:C V:G vi:Am I7:C7 IV:F iv:Fm I:C",
+    "diagrams": "C/I G/V Am/vi C7/I7 F/IV Fm/iv"
+  },
+  "C | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:C(C-E-G) V7/vi:E7(E-G#-B-D) IV:F(F-A-C) iv:Fm(F-G#-C) I:C(C-E-G)",
+    "player": "I:C V7/vi:E7 IV:F iv:Fm I:C",
+    "diagrams": "C/I E7/V7/vi F/IV Fm/iv"
+  },
+  "C | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Cm(C-D#-G) VI:G#(G#-C-D#) III:D#(D#-G-A#) VII:A#(A#-D-F)",
+    "player": "i:Cm VI:G# III:D# VII:A#",
+    "diagrams": "Cm/i G#/VI D#/III A#/VII"
+  },
+  "C | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:C(C-E-G) bVII:A#(A#-D-F) IV:F(F-A-C) I:C(C-E-G)",
+    "player": "I:C bVII:A# IV:F I:C",
+    "diagrams": "C/I A#/bVII F/IV"
+  },
+  "C | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:C(C-E-G) II:D(D-F#-A) IV:F(F-A-C) bVII:A#(A#-D-F) I:C(C-E-G)",
+    "player": "I:C II:D IV:F bVII:A# I:C",
+    "diagrams": "C/I D/II F/IV A#/bVII"
+  },
+  "C | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:C(C-E-G) V:G(G-B-D) I:C(C-E-G) V:G(G-B-D) bVII:A#(A#-D-F) IV:F(F-A-C) bVII:A#(A#-D-F) IV:F(F-A-C)",
+    "player": "I:C V:G I:C V:G bVII:A# IV:F bVII:A# IV:F",
+    "diagrams": "C/I G/V A#/bVII F/IV"
+  },
+  "C | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Cm(C-D#-G) VII:A#(A#-D-F) VI:G#(G#-C-D#) V:G(G-B-D)",
+    "player": "i:Cm VII:A# VI:G# V:G",
+    "diagrams": "Cm/i A#/VII G#/VI G/V"
+  },
+  "C | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:C(C-E-G) vi:Am(A-C-E) ii:Dm(D-F-A) V:G(G-B-D)",
+    "player": "I:C vi:Am ii:Dm V:G",
+    "diagrams": "C/I Am/vi Dm/ii G/V"
+  },
+  "C | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Dm(D-F-A) V:G(G-B-D) I:C(C-E-G)",
+    "player": "ii:Dm V:G I:C",
+    "diagrams": "Dm/ii G/V C/I"
+  },
+  "G | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:G(G-B-D) V:D(D-F#-A) vi:Em(E-G-B) IV:C(C-E-G)",
+    "player": "I:G V:D vi:Em IV:C",
+    "diagrams": "G/I D/V Em/vi C/IV"
+  },
+  "G | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:G(G-B-D) IV:C(C-E-G) V:D(D-F#-A) I:G(G-B-D)",
+    "player": "I:G IV:C V:D I:G",
+    "diagrams": "G/I C/IV D/V"
+  },
+  "G | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Gm(G-A#-D) bII:G#(G#-C-D#) bIII:A#(A#-D-F) bVII:F(F-A-C)",
+    "player": "i:Gm bII:G# bIII:A# bVII:F",
+    "diagrams": "Gm/i G#/bII A#/bIII F/bVII"
+  },
+  "G | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:G(G-B-D) iii:Bm(B-D-F#) IV:C(C-E-G) V:D(D-F#-A)",
+    "player": "I:G iii:Bm IV:C V:D",
+    "diagrams": "G/I Bm/iii C/IV D/V"
+  },
+  "G | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Em(E-G-B) IV:C(C-E-G) I:G(G-B-D) V:D(D-F#-A)",
+    "player": "vi:Em IV:C I:G V:D",
+    "diagrams": "Em/vi C/IV G/I D/V"
+  },
+  "G | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:G(G-B-D) III:B(B-D#-F#) IV:C(C-E-G) iv:Cm(C-D#-G)",
+    "player": "I:G III:B IV:C iv:Cm",
+    "diagrams": "G/I B/III C/IV Cm/iv"
+  },
+  "G | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:G(G-B-D) V:D(D-F#-A) vi:Em(E-G-B) I7:G7(G-B-D-F) IV:C(C-E-G) iv:Cm(C-D#-G) I:G(G-B-D)",
+    "player": "I:G V:D vi:Em I7:G7 IV:C iv:Cm I:G",
+    "diagrams": "G/I D/V Em/vi G7/I7 C/IV Cm/iv"
+  },
+  "G | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:G(G-B-D) V7/vi:B7(B-D#-F#-A) IV:C(C-E-G) iv:Cm(C-D#-G) I:G(G-B-D)",
+    "player": "I:G V7/vi:B7 IV:C iv:Cm I:G",
+    "diagrams": "G/I B7/V7/vi C/IV Cm/iv"
+  },
+  "G | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Gm(G-A#-D) VI:D#(D#-G-A#) III:A#(A#-D-F) VII:F(F-A-C)",
+    "player": "i:Gm VI:D# III:A# VII:F",
+    "diagrams": "Gm/i D#/VI A#/III F/VII"
+  },
+  "G | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:G(G-B-D) bVII:F(F-A-C) IV:C(C-E-G) I:G(G-B-D)",
+    "player": "I:G bVII:F IV:C I:G",
+    "diagrams": "G/I F/bVII C/IV"
+  },
+  "G | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:G(G-B-D) II:A(A-C#-E) IV:C(C-E-G) bVII:F(F-A-C) I:G(G-B-D)",
+    "player": "I:G II:A IV:C bVII:F I:G",
+    "diagrams": "G/I A/II C/IV F/bVII"
+  },
+  "G | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:G(G-B-D) V:D(D-F#-A) I:G(G-B-D) V:D(D-F#-A) bVII:F(F-A-C) IV:C(C-E-G) bVII:F(F-A-C) IV:C(C-E-G)",
+    "player": "I:G V:D I:G V:D bVII:F IV:C bVII:F IV:C",
+    "diagrams": "G/I D/V F/bVII C/IV"
+  },
+  "G | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Gm(G-A#-D) VII:F(F-A-C) VI:D#(D#-G-A#) V:D(D-F#-A)",
+    "player": "i:Gm VII:F VI:D# V:D",
+    "diagrams": "Gm/i F/VII D#/VI D/V"
+  },
+  "G | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:G(G-B-D) vi:Em(E-G-B) ii:Am(A-C-E) V:D(D-F#-A)",
+    "player": "I:G vi:Em ii:Am V:D",
+    "diagrams": "G/I Em/vi Am/ii D/V"
+  },
+  "G | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Am(A-C-E) V:D(D-F#-A) I:G(G-B-D)",
+    "player": "ii:Am V:D I:G",
+    "diagrams": "Am/ii D/V G/I"
+  },
+  "D | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:D(D-F#-A) V:A(A-C#-E) vi:Bm(B-D-F#) IV:G(G-B-D)",
+    "player": "I:D V:A vi:Bm IV:G",
+    "diagrams": "D/I A/V Bm/vi G/IV"
+  },
+  "D | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:D(D-F#-A) IV:G(G-B-D) V:A(A-C#-E) I:D(D-F#-A)",
+    "player": "I:D IV:G V:A I:D",
+    "diagrams": "D/I G/IV A/V"
+  },
+  "D | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Dm(D-F-A) bII:D#(D#-G-A#) bIII:F(F-A-C) bVII:C(C-E-G)",
+    "player": "i:Dm bII:D# bIII:F bVII:C",
+    "diagrams": "Dm/i D#/bII F/bIII C/bVII"
+  },
+  "D | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:D(D-F#-A) iii:F#m(F#-A-C#) IV:G(G-B-D) V:A(A-C#-E)",
+    "player": "I:D iii:F#m IV:G V:A",
+    "diagrams": "D/I F#m/iii G/IV A/V"
+  },
+  "D | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Bm(B-D-F#) IV:G(G-B-D) I:D(D-F#-A) V:A(A-C#-E)",
+    "player": "vi:Bm IV:G I:D V:A",
+    "diagrams": "Bm/vi G/IV D/I A/V"
+  },
+  "D | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:D(D-F#-A) III:F#(F#-A#-C#) IV:G(G-B-D) iv:Gm(G-A#-D)",
+    "player": "I:D III:F# IV:G iv:Gm",
+    "diagrams": "D/I F#/III G/IV Gm/iv"
+  },
+  "D | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:D(D-F#-A) V:A(A-C#-E) vi:Bm(B-D-F#) I7:D7(D-F#-A-C) IV:G(G-B-D) iv:Gm(G-A#-D) I:D(D-F#-A)",
+    "player": "I:D V:A vi:Bm I7:D7 IV:G iv:Gm I:D",
+    "diagrams": "D/I A/V Bm/vi D7/I7 G/IV Gm/iv"
+  },
+  "D | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:D(D-F#-A) V7/vi:F#7(F#-A#-C#-E) IV:G(G-B-D) iv:Gm(G-A#-D) I:D(D-F#-A)",
+    "player": "I:D V7/vi:F#7 IV:G iv:Gm I:D",
+    "diagrams": "D/I F#7/V7/vi G/IV Gm/iv"
+  },
+  "D | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Dm(D-F-A) VI:A#(A#-D-F) III:F(F-A-C) VII:C(C-E-G)",
+    "player": "i:Dm VI:A# III:F VII:C",
+    "diagrams": "Dm/i A#/VI F/III C/VII"
+  },
+  "D | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:D(D-F#-A) bVII:C(C-E-G) IV:G(G-B-D) I:D(D-F#-A)",
+    "player": "I:D bVII:C IV:G I:D",
+    "diagrams": "D/I C/bVII G/IV"
+  },
+  "D | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:D(D-F#-A) II:E(E-G#-B) IV:G(G-B-D) bVII:C(C-E-G) I:D(D-F#-A)",
+    "player": "I:D II:E IV:G bVII:C I:D",
+    "diagrams": "D/I E/II G/IV C/bVII"
+  },
+  "D | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:D(D-F#-A) V:A(A-C#-E) I:D(D-F#-A) V:A(A-C#-E) bVII:C(C-E-G) IV:G(G-B-D) bVII:C(C-E-G) IV:G(G-B-D)",
+    "player": "I:D V:A I:D V:A bVII:C IV:G bVII:C IV:G",
+    "diagrams": "D/I A/V C/bVII G/IV"
+  },
+  "D | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Dm(D-F-A) VII:C(C-E-G) VI:A#(A#-D-F) V:A(A-C#-E)",
+    "player": "i:Dm VII:C VI:A# V:A",
+    "diagrams": "Dm/i C/VII A#/VI A/V"
+  },
+  "D | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:D(D-F#-A) vi:Bm(B-D-F#) ii:Em(E-G-B) V:A(A-C#-E)",
+    "player": "I:D vi:Bm ii:Em V:A",
+    "diagrams": "D/I Bm/vi Em/ii A/V"
+  },
+  "D | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Em(E-G-B) V:A(A-C#-E) I:D(D-F#-A)",
+    "player": "ii:Em V:A I:D",
+    "diagrams": "Em/ii A/V D/I"
+  },
+  "A | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:A(A-C#-E) V:E(E-G#-B) vi:F#m(F#-A-C#) IV:D(D-F#-A)",
+    "player": "I:A V:E vi:F#m IV:D",
+    "diagrams": "A/I E/V F#m/vi D/IV"
+  },
+  "A | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:A(A-C#-E) IV:D(D-F#-A) V:E(E-G#-B) I:A(A-C#-E)",
+    "player": "I:A IV:D V:E I:A",
+    "diagrams": "A/I D/IV E/V"
+  },
+  "A | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Am(A-C-E) bII:A#(A#-D-F) bIII:C(C-E-G) bVII:G(G-B-D)",
+    "player": "i:Am bII:A# bIII:C bVII:G",
+    "diagrams": "Am/i A#/bII C/bIII G/bVII"
+  },
+  "A | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:A(A-C#-E) iii:C#m(C#-E-G#) IV:D(D-F#-A) V:E(E-G#-B)",
+    "player": "I:A iii:C#m IV:D V:E",
+    "diagrams": "A/I C#m/iii D/IV E/V"
+  },
+  "A | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:F#m(F#-A-C#) IV:D(D-F#-A) I:A(A-C#-E) V:E(E-G#-B)",
+    "player": "vi:F#m IV:D I:A V:E",
+    "diagrams": "F#m/vi D/IV A/I E/V"
+  },
+  "A | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:A(A-C#-E) III:C#(C#-F-G#) IV:D(D-F#-A) iv:Dm(D-F-A)",
+    "player": "I:A III:C# IV:D iv:Dm",
+    "diagrams": "A/I C#/III D/IV Dm/iv"
+  },
+  "A | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:A(A-C#-E) V:E(E-G#-B) vi:F#m(F#-A-C#) I7:A7(A-C#-E-G) IV:D(D-F#-A) iv:Dm(D-F-A) I:A(A-C#-E)",
+    "player": "I:A V:E vi:F#m I7:A7 IV:D iv:Dm I:A",
+    "diagrams": "A/I E/V F#m/vi A7/I7 D/IV Dm/iv"
+  },
+  "A | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:A(A-C#-E) V7/vi:C#7(C#-F-G#-B) IV:D(D-F#-A) iv:Dm(D-F-A) I:A(A-C#-E)",
+    "player": "I:A V7/vi:C#7 IV:D iv:Dm I:A",
+    "diagrams": "A/I C#7/V7/vi D/IV Dm/iv"
+  },
+  "A | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Am(A-C-E) VI:F(F-A-C) III:C(C-E-G) VII:G(G-B-D)",
+    "player": "i:Am VI:F III:C VII:G",
+    "diagrams": "Am/i F/VI C/III G/VII"
+  },
+  "A | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:A(A-C#-E) bVII:G(G-B-D) IV:D(D-F#-A) I:A(A-C#-E)",
+    "player": "I:A bVII:G IV:D I:A",
+    "diagrams": "A/I G/bVII D/IV"
+  },
+  "A | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:A(A-C#-E) II:B(B-D#-F#) IV:D(D-F#-A) bVII:G(G-B-D) I:A(A-C#-E)",
+    "player": "I:A II:B IV:D bVII:G I:A",
+    "diagrams": "A/I B/II D/IV G/bVII"
+  },
+  "A | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:A(A-C#-E) V:E(E-G#-B) I:A(A-C#-E) V:E(E-G#-B) bVII:G(G-B-D) IV:D(D-F#-A) bVII:G(G-B-D) IV:D(D-F#-A)",
+    "player": "I:A V:E I:A V:E bVII:G IV:D bVII:G IV:D",
+    "diagrams": "A/I E/V G/bVII D/IV"
+  },
+  "A | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Am(A-C-E) VII:G(G-B-D) VI:F(F-A-C) V:E(E-G#-B)",
+    "player": "i:Am VII:G VI:F V:E",
+    "diagrams": "Am/i G/VII F/VI E/V"
+  },
+  "A | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:A(A-C#-E) vi:F#m(F#-A-C#) ii:Bm(B-D-F#) V:E(E-G#-B)",
+    "player": "I:A vi:F#m ii:Bm V:E",
+    "diagrams": "A/I F#m/vi Bm/ii E/V"
+  },
+  "A | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Bm(B-D-F#) V:E(E-G#-B) I:A(A-C#-E)",
+    "player": "ii:Bm V:E I:A",
+    "diagrams": "Bm/ii E/V A/I"
+  },
+  "E | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:E(E-G#-B) V:B(B-D#-F#) vi:C#m(C#-E-G#) IV:A(A-C#-E)",
+    "player": "I:E V:B vi:C#m IV:A",
+    "diagrams": "E/I B/V C#m/vi A/IV"
+  },
+  "E | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:E(E-G#-B) IV:A(A-C#-E) V:B(B-D#-F#) I:E(E-G#-B)",
+    "player": "I:E IV:A V:B I:E",
+    "diagrams": "E/I A/IV B/V"
+  },
+  "E | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Em(E-G-B) bII:F(F-A-C) bIII:G(G-B-D) bVII:D(D-F#-A)",
+    "player": "i:Em bII:F bIII:G bVII:D",
+    "diagrams": "Em/i F/bII G/bIII D/bVII"
+  },
+  "E | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:E(E-G#-B) iii:G#m(G#-B-D#) IV:A(A-C#-E) V:B(B-D#-F#)",
+    "player": "I:E iii:G#m IV:A V:B",
+    "diagrams": "E/I G#m/iii A/IV B/V"
+  },
+  "E | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:C#m(C#-E-G#) IV:A(A-C#-E) I:E(E-G#-B) V:B(B-D#-F#)",
+    "player": "vi:C#m IV:A I:E V:B",
+    "diagrams": "C#m/vi A/IV E/I B/V"
+  },
+  "E | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:E(E-G#-B) III:G#(G#-C-D#) IV:A(A-C#-E) iv:Am(A-C-E)",
+    "player": "I:E III:G# IV:A iv:Am",
+    "diagrams": "E/I G#/III A/IV Am/iv"
+  },
+  "E | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:E(E-G#-B) V:B(B-D#-F#) vi:C#m(C#-E-G#) I7:E7(E-G#-B-D) IV:A(A-C#-E) iv:Am(A-C-E) I:E(E-G#-B)",
+    "player": "I:E V:B vi:C#m I7:E7 IV:A iv:Am I:E",
+    "diagrams": "E/I B/V C#m/vi E7/I7 A/IV Am/iv"
+  },
+  "E | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:E(E-G#-B) V7/vi:G#7(G#-C-D#-F#) IV:A(A-C#-E) iv:Am(A-C-E) I:E(E-G#-B)",
+    "player": "I:E V7/vi:G#7 IV:A iv:Am I:E",
+    "diagrams": "E/I G#7/V7/vi A/IV Am/iv"
+  },
+  "E | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Em(E-G-B) VI:C(C-E-G) III:G(G-B-D) VII:D(D-F#-A)",
+    "player": "i:Em VI:C III:G VII:D",
+    "diagrams": "Em/i C/VI G/III D/VII"
+  },
+  "E | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:E(E-G#-B) bVII:D(D-F#-A) IV:A(A-C#-E) I:E(E-G#-B)",
+    "player": "I:E bVII:D IV:A I:E",
+    "diagrams": "E/I D/bVII A/IV"
+  },
+  "E | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:E(E-G#-B) II:F#(F#-A#-C#) IV:A(A-C#-E) bVII:D(D-F#-A) I:E(E-G#-B)",
+    "player": "I:E II:F# IV:A bVII:D I:E",
+    "diagrams": "E/I F#/II A/IV D/bVII"
+  },
+  "E | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:E(E-G#-B) V:B(B-D#-F#) I:E(E-G#-B) V:B(B-D#-F#) bVII:D(D-F#-A) IV:A(A-C#-E) bVII:D(D-F#-A) IV:A(A-C#-E)",
+    "player": "I:E V:B I:E V:B bVII:D IV:A bVII:D IV:A",
+    "diagrams": "E/I B/V D/bVII A/IV"
+  },
+  "E | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Em(E-G-B) VII:D(D-F#-A) VI:C(C-E-G) V:B(B-D#-F#)",
+    "player": "i:Em VII:D VI:C V:B",
+    "diagrams": "Em/i D/VII C/VI B/V"
+  },
+  "E | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:E(E-G#-B) vi:C#m(C#-E-G#) ii:F#m(F#-A-C#) V:B(B-D#-F#)",
+    "player": "I:E vi:C#m ii:F#m V:B",
+    "diagrams": "E/I C#m/vi F#m/ii B/V"
+  },
+  "E | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:F#m(F#-A-C#) V:B(B-D#-F#) I:E(E-G#-B)",
+    "player": "ii:F#m V:B I:E",
+    "diagrams": "F#m/ii B/V E/I"
+  },
+  "B | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:B(B-D#-F#) V:F#(F#-A#-C#) vi:G#m(G#-B-D#) IV:E(E-G#-B)",
+    "player": "I:B V:F# vi:G#m IV:E",
+    "diagrams": "B/I F#/V G#m/vi E/IV"
+  },
+  "B | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:B(B-D#-F#) IV:E(E-G#-B) V:F#(F#-A#-C#) I:B(B-D#-F#)",
+    "player": "I:B IV:E V:F# I:B",
+    "diagrams": "B/I E/IV F#/V"
+  },
+  "B | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Bm(B-D-F#) bII:C(C-E-G) bIII:D(D-F#-A) bVII:A(A-C#-E)",
+    "player": "i:Bm bII:C bIII:D bVII:A",
+    "diagrams": "Bm/i C/bII D/bIII A/bVII"
+  },
+  "B | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:B(B-D#-F#) iii:D#m(D#-F#-A#) IV:E(E-G#-B) V:F#(F#-A#-C#)",
+    "player": "I:B iii:D#m IV:E V:F#",
+    "diagrams": "B/I D#m/iii E/IV F#/V"
+  },
+  "B | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:G#m(G#-B-D#) IV:E(E-G#-B) I:B(B-D#-F#) V:F#(F#-A#-C#)",
+    "player": "vi:G#m IV:E I:B V:F#",
+    "diagrams": "G#m/vi E/IV B/I F#/V"
+  },
+  "B | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:B(B-D#-F#) III:D#(D#-G-A#) IV:E(E-G#-B) iv:Em(E-G-B)",
+    "player": "I:B III:D# IV:E iv:Em",
+    "diagrams": "B/I D#/III E/IV Em/iv"
+  },
+  "B | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:B(B-D#-F#) V:F#(F#-A#-C#) vi:G#m(G#-B-D#) I7:B7(B-D#-F#-A) IV:E(E-G#-B) iv:Em(E-G-B) I:B(B-D#-F#)",
+    "player": "I:B V:F# vi:G#m I7:B7 IV:E iv:Em I:B",
+    "diagrams": "B/I F#/V G#m/vi B7/I7 E/IV Em/iv"
+  },
+  "B | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:B(B-D#-F#) V7/vi:D#7(D#-G-A#-C#) IV:E(E-G#-B) iv:Em(E-G-B) I:B(B-D#-F#)",
+    "player": "I:B V7/vi:D#7 IV:E iv:Em I:B",
+    "diagrams": "B/I D#7/V7/vi E/IV Em/iv"
+  },
+  "B | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Bm(B-D-F#) VI:G(G-B-D) III:D(D-F#-A) VII:A(A-C#-E)",
+    "player": "i:Bm VI:G III:D VII:A",
+    "diagrams": "Bm/i G/VI D/III A/VII"
+  },
+  "B | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:B(B-D#-F#) bVII:A(A-C#-E) IV:E(E-G#-B) I:B(B-D#-F#)",
+    "player": "I:B bVII:A IV:E I:B",
+    "diagrams": "B/I A/bVII E/IV"
+  },
+  "B | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:B(B-D#-F#) II:C#(C#-F-G#) IV:E(E-G#-B) bVII:A(A-C#-E) I:B(B-D#-F#)",
+    "player": "I:B II:C# IV:E bVII:A I:B",
+    "diagrams": "B/I C#/II E/IV A/bVII"
+  },
+  "B | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:B(B-D#-F#) V:F#(F#-A#-C#) I:B(B-D#-F#) V:F#(F#-A#-C#) bVII:A(A-C#-E) IV:E(E-G#-B) bVII:A(A-C#-E) IV:E(E-G#-B)",
+    "player": "I:B V:F# I:B V:F# bVII:A IV:E bVII:A IV:E",
+    "diagrams": "B/I F#/V A/bVII E/IV"
+  },
+  "B | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Bm(B-D-F#) VII:A(A-C#-E) VI:G(G-B-D) V:F#(F#-A#-C#)",
+    "player": "i:Bm VII:A VI:G V:F#",
+    "diagrams": "Bm/i A/VII G/VI F#/V"
+  },
+  "B | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:B(B-D#-F#) vi:G#m(G#-B-D#) ii:C#m(C#-E-G#) V:F#(F#-A#-C#)",
+    "player": "I:B vi:G#m ii:C#m V:F#",
+    "diagrams": "B/I G#m/vi C#m/ii F#/V"
+  },
+  "B | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:C#m(C#-E-G#) V:F#(F#-A#-C#) I:B(B-D#-F#)",
+    "player": "ii:C#m V:F# I:B",
+    "diagrams": "C#m/ii F#/V B/I"
+  },
+  "F#/Gb | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:F#(F#-A#-C#) V:C#(C#-E#-G#) vi:D#m(D#-F#-A#) IV:B(B-D#-F#)",
+    "player": "I:F# V:C# vi:D#m IV:B",
+    "diagrams": "F#/I C#/V D#m/vi B/IV"
+  },
+  "F#/Gb | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:F#(F#-A#-C#) IV:B(B-D#-F#) V:C#(C#-E#-G#) I:F#(F#-A#-C#)",
+    "player": "I:F# IV:B V:C# I:F#",
+    "diagrams": "F#/I B/IV C#/V"
+  },
+  "F#/Gb | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:F#m(F#-A-C#) bII:G(G-B-D) bIII:A(A-C#-E) bVII:E(E-G#-B)",
+    "player": "i:F#m bII:G bIII:A bVII:E",
+    "diagrams": "F#m/i G/bII A/bIII E/bVII"
+  },
+  "F#/Gb | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:F#(F#-A#-C#) iii:A#m(A#-C#-E#) IV:B(B-D#-F#) V:C#(C#-E#-G#)",
+    "player": "I:F# iii:A#m IV:B V:C#",
+    "diagrams": "F#/I A#m/iii B/IV C#/V"
+  },
+  "F#/Gb | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:D#m(D#-F#-A#) IV:B(B-D#-F#) I:F#(F#-A#-C#) V:C#(C#-E#-G#)",
+    "player": "vi:D#m IV:B I:F# V:C#",
+    "diagrams": "D#m/vi B/IV F#/I C#/V"
+  },
+  "F#/Gb | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:F#(F#-A#-C#) III:A#(A#-D-F) IV:B(B-D#-F#) iv:Bm(B-D-F#)",
+    "player": "I:F# III:A# IV:B iv:Bm",
+    "diagrams": "F#/I A#/III B/IV Bm/iv"
+  },
+  "F#/Gb | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:F#(F#-A#-C#) V:C#(C#-E#-G#) vi:D#m(D#-F#-A#) I7:F#7(F#-A#-C#-E) IV:B(B-D#-F#) iv:Bm(B-D-F#) I:F#(F#-A#-C#)",
+    "player": "I:F# V:C# vi:D#m I7:F#7 IV:B iv:Bm I:F#",
+    "diagrams": "F#/I C#/V D#m/vi F#7/I7 B/IV Bm/iv"
+  },
+  "F#/Gb | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:F#(F#-A#-C#) V7/vi:A#7(A#-D-F-G#) IV:B(B-D#-F#) iv:Bm(B-D-F#) I:F#(F#-A#-C#)",
+    "player": "I:F# V7/vi:A#7 IV:B iv:Bm I:F#",
+    "diagrams": "F#/I A#7/V7/vi B/IV Bm/iv"
+  },
+  "F#/Gb | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:F#m(F#-A-C#) VI:D(D-F#-A) III:A(A-C#-E) VII:E(E-G#-B)",
+    "player": "i:F#m VI:D III:A VII:E",
+    "diagrams": "F#m/i D/VI A/III E/VII"
+  },
+  "F#/Gb | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:F#(F#-A#-C#) bVII:E(E-G#-B) IV:B(B-D#-F#) I:F#(F#-A#-C#)",
+    "player": "I:F# bVII:E IV:B I:F#",
+    "diagrams": "F#/I E/bVII B/IV"
+  },
+  "F#/Gb | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:F#(F#-A#-C#) II:G#(G#-C-D#) IV:B(B-D#-F#) bVII:E(E-G#-B) I:F#(F#-A#-C#)",
+    "player": "I:F# II:G# IV:B bVII:E I:F#",
+    "diagrams": "F#/I G#/II B/IV E/bVII"
+  },
+  "F#/Gb | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:F#(F#-A#-C#) V:C#(C#-E#-G#) I:F#(F#-A#-C#) V:C#(C#-E#-G#) bVII:E(E-G#-B) IV:B(B-D#-F#) bVII:E(E-G#-B) IV:B(B-D#-F#)",
+    "player": "I:F# V:C# I:F# V:C# bVII:E IV:B bVII:E IV:B",
+    "diagrams": "F#/I C#/V E/bVII B/IV"
+  },
+  "F#/Gb | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:F#m(F#-A-C#) VII:E(E-G#-B) VI:D(D-F#-A) V:C#(C#-E#-G#)",
+    "player": "i:F#m VII:E VI:D V:C#",
+    "diagrams": "F#m/i E/VII D/VI C#/V"
+  },
+  "F#/Gb | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:F#(F#-A#-C#) vi:D#m(D#-F#-A#) ii:G#m(G#-B-D#) V:C#(C#-E#-G#)",
+    "player": "I:F# vi:D#m ii:G#m V:C#",
+    "diagrams": "F#/I D#m/vi G#m/ii C#/V"
+  },
+  "F#/Gb | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:G#m(G#-B-D#) V:C#(C#-E#-G#) I:F#(F#-A#-C#)",
+    "player": "ii:G#m V:C# I:F#",
+    "diagrams": "G#m/ii C#/V F#/I"
+  },
+  "Db | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:Db(Db-F-Ab) V:Ab(Ab-C-Eb) vi:Bbm(Bb-Db-F) IV:Gb(Gb-Bb-Db)",
+    "player": "I:Db V:Ab vi:Bbm IV:Gb",
+    "diagrams": "Db/I Ab/V Bbm/vi Gb/IV"
+  },
+  "Db | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:Db(Db-F-Ab) IV:Gb(Gb-Bb-Db) V:Ab(Ab-C-Eb) I:Db(Db-F-Ab)",
+    "player": "I:Db IV:Gb V:Ab I:Db",
+    "diagrams": "Db/I Gb/IV Ab/V"
+  },
+  "Db | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Dbm(Db-E-Ab) bII:D(D-Gb-A) bIII:E(E-Ab-B) bVII:B(B-Eb-Gb)",
+    "player": "i:Dbm bII:D bIII:E bVII:B",
+    "diagrams": "Dbm/i D/bII E/bIII B/bVII"
+  },
+  "Db | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:Db(Db-F-Ab) iii:Fm(F-Ab-C) IV:Gb(Gb-Bb-Db) V:Ab(Ab-C-Eb)",
+    "player": "I:Db iii:Fm IV:Gb V:Ab",
+    "diagrams": "Db/I Fm/iii Gb/IV Ab/V"
+  },
+  "Db | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Bbm(Bb-Db-F) IV:Gb(Gb-Bb-Db) I:Db(Db-F-Ab) V:Ab(Ab-C-Eb)",
+    "player": "vi:Bbm IV:Gb I:Db V:Ab",
+    "diagrams": "Bbm/vi Gb/IV Db/I Ab/V"
+  },
+  "Db | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:Db(Db-F-Ab) III:F(F-A-C) IV:Gb(Gb-Bb-Db) iv:Gbm(Gb-A-Db)",
+    "player": "I:Db III:F IV:Gb iv:Gbm",
+    "diagrams": "Db/I F/III Gb/IV Gbm/iv"
+  },
+  "Db | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:Db(Db-F-Ab) V:Ab(Ab-C-Eb) vi:Bbm(Bb-Db-F) I7:Db7(Db-F-Ab-B) IV:Gb(Gb-Bb-Db) iv:Gbm(Gb-A-Db) I:Db(Db-F-Ab)",
+    "player": "I:Db V:Ab vi:Bbm I7:Db7 IV:Gb iv:Gbm I:Db",
+    "diagrams": "Db/I Ab/V Bbm/vi Db7/I7 Gb/IV Gbm/iv"
+  },
+  "Db | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:Db(Db-F-Ab) V7/vi:F7(F-A-C-Eb) IV:Gb(Gb-Bb-Db) iv:Gbm(Gb-A-Db) I:Db(Db-F-Ab)",
+    "player": "I:Db V7/vi:F7 IV:Gb iv:Gbm I:Db",
+    "diagrams": "Db/I F7/V7/vi Gb/IV Gbm/iv"
+  },
+  "Db | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Dbm(Db-E-Ab) VI:A(A-Db-E) III:E(E-Ab-B) VII:B(B-Eb-Gb)",
+    "player": "i:Dbm VI:A III:E VII:B",
+    "diagrams": "Dbm/i A/VI E/III B/VII"
+  },
+  "Db | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:Db(Db-F-Ab) bVII:B(B-Eb-Gb) IV:Gb(Gb-Bb-Db) I:Db(Db-F-Ab)",
+    "player": "I:Db bVII:B IV:Gb I:Db",
+    "diagrams": "Db/I B/bVII Gb/IV"
+  },
+  "Db | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:Db(Db-F-Ab) II:Eb(Eb-G-Bb) IV:Gb(Gb-Bb-Db) bVII:B(B-Eb-Gb) I:Db(Db-F-Ab)",
+    "player": "I:Db II:Eb IV:Gb bVII:B I:Db",
+    "diagrams": "Db/I Eb/II Gb/IV B/bVII"
+  },
+  "Db | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:Db(Db-F-Ab) V:Ab(Ab-C-Eb) I:Db(Db-F-Ab) V:Ab(Ab-C-Eb) bVII:B(B-Eb-Gb) IV:Gb(Gb-Bb-Db) bVII:B(B-Eb-Gb) IV:Gb(Gb-Bb-Db)",
+    "player": "I:Db V:Ab I:Db V:Ab bVII:B IV:Gb bVII:B IV:Gb",
+    "diagrams": "Db/I Ab/V B/bVII Gb/IV"
+  },
+  "Db | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Dbm(Db-E-Ab) VII:B(B-Eb-Gb) VI:A(A-Db-E) V:Ab(Ab-C-Eb)",
+    "player": "i:Dbm VII:B VI:A V:Ab",
+    "diagrams": "Dbm/i B/VII A/VI Ab/V"
+  },
+  "Db | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:Db(Db-F-Ab) vi:Bbm(Bb-Db-F) ii:Ebm(Eb-Gb-Bb) V:Ab(Ab-C-Eb)",
+    "player": "I:Db vi:Bbm ii:Ebm V:Ab",
+    "diagrams": "Db/I Bbm/vi Ebm/ii Ab/V"
+  },
+  "Db | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Ebm(Eb-Gb-Bb) V:Ab(Ab-C-Eb) I:Db(Db-F-Ab)",
+    "player": "ii:Ebm V:Ab I:Db",
+    "diagrams": "Ebm/ii Ab/V Db/I"
+  },
+  "Ab | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:Ab(Ab-C-Eb) V:Eb(Eb-G-Bb) vi:Fm(F-Ab-C) IV:Db(Db-F-Ab)",
+    "player": "I:Ab V:Eb vi:Fm IV:Db",
+    "diagrams": "Ab/I Eb/V Fm/vi Db/IV"
+  },
+  "Ab | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:Ab(Ab-C-Eb) IV:Db(Db-F-Ab) V:Eb(Eb-G-Bb) I:Ab(Ab-C-Eb)",
+    "player": "I:Ab IV:Db V:Eb I:Ab",
+    "diagrams": "Ab/I Db/IV Eb/V"
+  },
+  "Ab | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Abm(Ab-B-Eb) bII:A(A-Db-E) bIII:B(B-Eb-Gb) bVII:Gb(Gb-Bb-Db)",
+    "player": "i:Abm bII:A bIII:B bVII:Gb",
+    "diagrams": "Abm/i A/bII B/bIII Gb/bVII"
+  },
+  "Ab | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:Ab(Ab-C-Eb) iii:Cm(C-Eb-G) IV:Db(Db-F-Ab) V:Eb(Eb-G-Bb)",
+    "player": "I:Ab iii:Cm IV:Db V:Eb",
+    "diagrams": "Ab/I Cm/iii Db/IV Eb/V"
+  },
+  "Ab | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Fm(F-Ab-C) IV:Db(Db-F-Ab) I:Ab(Ab-C-Eb) V:Eb(Eb-G-Bb)",
+    "player": "vi:Fm IV:Db I:Ab V:Eb",
+    "diagrams": "Fm/vi Db/IV Ab/I Eb/V"
+  },
+  "Ab | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:Ab(Ab-C-Eb) III:C(C-E-G) IV:Db(Db-F-Ab) iv:Dbm(Db-E-Ab)",
+    "player": "I:Ab III:C IV:Db iv:Dbm",
+    "diagrams": "Ab/I C/III Db/IV Dbm/iv"
+  },
+  "Ab | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:Ab(Ab-C-Eb) V:Eb(Eb-G-Bb) vi:Fm(F-Ab-C) I7:Ab7(Ab-C-Eb-Gb) IV:Db(Db-F-Ab) iv:Dbm(Db-E-Ab) I:Ab(Ab-C-Eb)",
+    "player": "I:Ab V:Eb vi:Fm I7:Ab7 IV:Db iv:Dbm I:Ab",
+    "diagrams": "Ab/I Eb/V Fm/vi Ab7/I7 Db/IV Dbm/iv"
+  },
+  "Ab | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:Ab(Ab-C-Eb) V7/vi:C7(C-E-G-Bb) IV:Db(Db-F-Ab) iv:Dbm(Db-E-Ab) I:Ab(Ab-C-Eb)",
+    "player": "I:Ab V7/vi:C7 IV:Db iv:Dbm I:Ab",
+    "diagrams": "Ab/I C7/V7/vi Db/IV Dbm/iv"
+  },
+  "Ab | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Abm(Ab-B-Eb) VI:E(E-Ab-B) III:B(B-Eb-Gb) VII:Gb(Gb-Bb-Db)",
+    "player": "i:Abm VI:E III:B VII:Gb",
+    "diagrams": "Abm/i E/VI B/III Gb/VII"
+  },
+  "Ab | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:Ab(Ab-C-Eb) bVII:Gb(Gb-Bb-Db) IV:Db(Db-F-Ab) I:Ab(Ab-C-Eb)",
+    "player": "I:Ab bVII:Gb IV:Db I:Ab",
+    "diagrams": "Ab/I Gb/bVII Db/IV"
+  },
+  "Ab | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:Ab(Ab-C-Eb) II:Bb(Bb-D-F) IV:Db(Db-F-Ab) bVII:Gb(Gb-Bb-Db) I:Ab(Ab-C-Eb)",
+    "player": "I:Ab II:Bb IV:Db bVII:Gb I:Ab",
+    "diagrams": "Ab/I Bb/II Db/IV Gb/bVII"
+  },
+  "Ab | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:Ab(Ab-C-Eb) V:Eb(Eb-G-Bb) I:Ab(Ab-C-Eb) V:Eb(Eb-G-Bb) bVII:Gb(Gb-Bb-Db) IV:Db(Db-F-Ab) bVII:Gb(Gb-Bb-Db) IV:Db(Db-F-Ab)",
+    "player": "I:Ab V:Eb I:Ab V:Eb bVII:Gb IV:Db bVII:Gb IV:Db",
+    "diagrams": "Ab/I Eb/V Gb/bVII Db/IV"
+  },
+  "Ab | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Abm(Ab-B-Eb) VII:Gb(Gb-Bb-Db) VI:E(E-Ab-B) V:Eb(Eb-G-Bb)",
+    "player": "i:Abm VII:Gb VI:E V:Eb",
+    "diagrams": "Abm/i Gb/VII E/VI Eb/V"
+  },
+  "Ab | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:Ab(Ab-C-Eb) vi:Fm(F-Ab-C) ii:Bbm(Bb-Db-F) V:Eb(Eb-G-Bb)",
+    "player": "I:Ab vi:Fm ii:Bbm V:Eb",
+    "diagrams": "Ab/I Fm/vi Bbm/ii Eb/V"
+  },
+  "Ab | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Bbm(Bb-Db-F) V:Eb(Eb-G-Bb) I:Ab(Ab-C-Eb)",
+    "player": "ii:Bbm V:Eb I:Ab",
+    "diagrams": "Bbm/ii Eb/V Ab/I"
+  },
+  "Eb | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:Eb(Eb-G-Bb) V:Bb(Bb-D-F) vi:Cm(C-Eb-G) IV:Ab(Ab-C-Eb)",
+    "player": "I:Eb V:Bb vi:Cm IV:Ab",
+    "diagrams": "Eb/I Bb/V Cm/vi Ab/IV"
+  },
+  "Eb | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:Eb(Eb-G-Bb) IV:Ab(Ab-C-Eb) V:Bb(Bb-D-F) I:Eb(Eb-G-Bb)",
+    "player": "I:Eb IV:Ab V:Bb I:Eb",
+    "diagrams": "Eb/I Ab/IV Bb/V"
+  },
+  "Eb | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Ebm(Eb-Gb-Bb) bII:E(E-Ab-B) bIII:Gb(Gb-Bb-Db) bVII:Db(Db-F-Ab)",
+    "player": "i:Ebm bII:E bIII:Gb bVII:Db",
+    "diagrams": "Ebm/i E/bII Gb/bIII Db/bVII"
+  },
+  "Eb | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:Eb(Eb-G-Bb) iii:Gm(G-Bb-D) IV:Ab(Ab-C-Eb) V:Bb(Bb-D-F)",
+    "player": "I:Eb iii:Gm IV:Ab V:Bb",
+    "diagrams": "Eb/I Gm/iii Ab/IV Bb/V"
+  },
+  "Eb | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Cm(C-Eb-G) IV:Ab(Ab-C-Eb) I:Eb(Eb-G-Bb) V:Bb(Bb-D-F)",
+    "player": "vi:Cm IV:Ab I:Eb V:Bb",
+    "diagrams": "Cm/vi Ab/IV Eb/I Bb/V"
+  },
+  "Eb | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:Eb(Eb-G-Bb) III:G(G-B-D) IV:Ab(Ab-C-Eb) iv:Abm(Ab-B-Eb)",
+    "player": "I:Eb III:G IV:Ab iv:Abm",
+    "diagrams": "Eb/I G/III Ab/IV Abm/iv"
+  },
+  "Eb | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:Eb(Eb-G-Bb) V:Bb(Bb-D-F) vi:Cm(C-Eb-G) I7:Eb7(Eb-G-Bb-Db) IV:Ab(Ab-C-Eb) iv:Abm(Ab-B-Eb) I:Eb(Eb-G-Bb)",
+    "player": "I:Eb V:Bb vi:Cm I7:Eb7 IV:Ab iv:Abm I:Eb",
+    "diagrams": "Eb/I Bb/V Cm/vi Eb7/I7 Ab/IV Abm/iv"
+  },
+  "Eb | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:Eb(Eb-G-Bb) V7/vi:G7(G-B-D-F) IV:Ab(Ab-C-Eb) iv:Abm(Ab-B-Eb) I:Eb(Eb-G-Bb)",
+    "player": "I:Eb V7/vi:G7 IV:Ab iv:Abm I:Eb",
+    "diagrams": "Eb/I G7/V7/vi Ab/IV Abm/iv"
+  },
+  "Eb | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Ebm(Eb-Gb-Bb) VI:B(B-Eb-Gb) III:Gb(Gb-Bb-Db) VII:Db(Db-F-Ab)",
+    "player": "i:Ebm VI:B III:Gb VII:Db",
+    "diagrams": "Ebm/i B/VI Gb/III Db/VII"
+  },
+  "Eb | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:Eb(Eb-G-Bb) bVII:Db(Db-F-Ab) IV:Ab(Ab-C-Eb) I:Eb(Eb-G-Bb)",
+    "player": "I:Eb bVII:Db IV:Ab I:Eb",
+    "diagrams": "Eb/I Db/bVII Ab/IV"
+  },
+  "Eb | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:Eb(Eb-G-Bb) II:F(F-A-C) IV:Ab(Ab-C-Eb) bVII:Db(Db-F-Ab) I:Eb(Eb-G-Bb)",
+    "player": "I:Eb II:F IV:Ab bVII:Db I:Eb",
+    "diagrams": "Eb/I F/II Ab/IV Db/bVII"
+  },
+  "Eb | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:Eb(Eb-G-Bb) V:Bb(Bb-D-F) I:Eb(Eb-G-Bb) V:Bb(Bb-D-F) bVII:Db(Db-F-Ab) IV:Ab(Ab-C-Eb) bVII:Db(Db-F-Ab) IV:Ab(Ab-C-Eb)",
+    "player": "I:Eb V:Bb I:Eb V:Bb bVII:Db IV:Ab bVII:Db IV:Ab",
+    "diagrams": "Eb/I Bb/V Db/bVII Ab/IV"
+  },
+  "Eb | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Ebm(Eb-Gb-Bb) VII:Db(Db-F-Ab) VI:B(B-Eb-Gb) V:Bb(Bb-D-F)",
+    "player": "i:Ebm VII:Db VI:B V:Bb",
+    "diagrams": "Ebm/i Db/VII B/VI Bb/V"
+  },
+  "Eb | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:Eb(Eb-G-Bb) vi:Cm(C-Eb-G) ii:Fm(F-Ab-C) V:Bb(Bb-D-F)",
+    "player": "I:Eb vi:Cm ii:Fm V:Bb",
+    "diagrams": "Eb/I Cm/vi Fm/ii Bb/V"
+  },
+  "Eb | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Fm(F-Ab-C) V:Bb(Bb-D-F) I:Eb(Eb-G-Bb)",
+    "player": "ii:Fm V:Bb I:Eb",
+    "diagrams": "Fm/ii Bb/V Eb/I"
+  },
+  "Bb | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:Bb(Bb-D-F) V:F(F-A-C) vi:Gm(G-Bb-D) IV:Eb(Eb-G-Bb)",
+    "player": "I:Bb V:F vi:Gm IV:Eb",
+    "diagrams": "Bb/I F/V Gm/vi Eb/IV"
+  },
+  "Bb | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:Bb(Bb-D-F) IV:Eb(Eb-G-Bb) V:F(F-A-C) I:Bb(Bb-D-F)",
+    "player": "I:Bb IV:Eb V:F I:Bb",
+    "diagrams": "Bb/I Eb/IV F/V"
+  },
+  "Bb | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Bbm(Bb-Db-F) bII:B(B-Eb-Gb) bIII:Db(Db-F-Ab) bVII:Ab(Ab-C-Eb)",
+    "player": "i:Bbm bII:B bIII:Db bVII:Ab",
+    "diagrams": "Bbm/i B/bII Db/bIII Ab/bVII"
+  },
+  "Bb | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:Bb(Bb-D-F) iii:Dm(D-F-A) IV:Eb(Eb-G-Bb) V:F(F-A-C)",
+    "player": "I:Bb iii:Dm IV:Eb V:F",
+    "diagrams": "Bb/I Dm/iii Eb/IV F/V"
+  },
+  "Bb | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Gm(G-Bb-D) IV:Eb(Eb-G-Bb) I:Bb(Bb-D-F) V:F(F-A-C)",
+    "player": "vi:Gm IV:Eb I:Bb V:F",
+    "diagrams": "Gm/vi Eb/IV Bb/I F/V"
+  },
+  "Bb | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:Bb(Bb-D-F) III:D(D-Gb-A) IV:Eb(Eb-G-Bb) iv:Ebm(Eb-Gb-Bb)",
+    "player": "I:Bb III:D IV:Eb iv:Ebm",
+    "diagrams": "Bb/I D/III Eb/IV Ebm/iv"
+  },
+  "Bb | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:Bb(Bb-D-F) V:F(F-A-C) vi:Gm(G-Bb-D) I7:Bb7(Bb-D-F-Ab) IV:Eb(Eb-G-Bb) iv:Ebm(Eb-Gb-Bb) I:Bb(Bb-D-F)",
+    "player": "I:Bb V:F vi:Gm I7:Bb7 IV:Eb iv:Ebm I:Bb",
+    "diagrams": "Bb/I F/V Gm/vi Bb7/I7 Eb/IV Ebm/iv"
+  },
+  "Bb | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:Bb(Bb-D-F) V7/vi:D7(D-Gb-A-C) IV:Eb(Eb-G-Bb) iv:Ebm(Eb-Gb-Bb) I:Bb(Bb-D-F)",
+    "player": "I:Bb V7/vi:D7 IV:Eb iv:Ebm I:Bb",
+    "diagrams": "Bb/I D7/V7/vi Eb/IV Ebm/iv"
+  },
+  "Bb | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Bbm(Bb-Db-F) VI:Gb(Gb-Bb-Db) III:Db(Db-F-Ab) VII:Ab(Ab-C-Eb)",
+    "player": "i:Bbm VI:Gb III:Db VII:Ab",
+    "diagrams": "Bbm/i Gb/VI Db/III Ab/VII"
+  },
+  "Bb | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:Bb(Bb-D-F) bVII:Ab(Ab-C-Eb) IV:Eb(Eb-G-Bb) I:Bb(Bb-D-F)",
+    "player": "I:Bb bVII:Ab IV:Eb I:Bb",
+    "diagrams": "Bb/I Ab/bVII Eb/IV"
+  },
+  "Bb | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:Bb(Bb-D-F) II:C(C-E-G) IV:Eb(Eb-G-Bb) bVII:Ab(Ab-C-Eb) I:Bb(Bb-D-F)",
+    "player": "I:Bb II:C IV:Eb bVII:Ab I:Bb",
+    "diagrams": "Bb/I C/II Eb/IV Ab/bVII"
+  },
+  "Bb | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:Bb(Bb-D-F) V:F(F-A-C) I:Bb(Bb-D-F) V:F(F-A-C) bVII:Ab(Ab-C-Eb) IV:Eb(Eb-G-Bb) bVII:Ab(Ab-C-Eb) IV:Eb(Eb-G-Bb)",
+    "player": "I:Bb V:F I:Bb V:F bVII:Ab IV:Eb bVII:Ab IV:Eb",
+    "diagrams": "Bb/I F/V Ab/bVII Eb/IV"
+  },
+  "Bb | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Bbm(Bb-Db-F) VII:Ab(Ab-C-Eb) VI:Gb(Gb-Bb-Db) V:F(F-A-C)",
+    "player": "i:Bbm VII:Ab VI:Gb V:F",
+    "diagrams": "Bbm/i Ab/VII Gb/VI F/V"
+  },
+  "Bb | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:Bb(Bb-D-F) vi:Gm(G-Bb-D) ii:Cm(C-Eb-G) V:F(F-A-C)",
+    "player": "I:Bb vi:Gm ii:Cm V:F",
+    "diagrams": "Bb/I Gm/vi Cm/ii F/V"
+  },
+  "Bb | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Cm(C-Eb-G) V:F(F-A-C) I:Bb(Bb-D-F)",
+    "player": "ii:Cm V:F I:Bb",
+    "diagrams": "Cm/ii F/V Bb/I"
+  },
+  "F | Pop Anthem": {
+    "description": "I – V – vi – IV",
+    "chords": "I:F(F-A-C) V:C(C-E-G) vi:Dm(D-F-A) IV:Bb(Bb-D-F)",
+    "player": "I:F V:C vi:Dm IV:Bb",
+    "diagrams": "F/I C/V Dm/vi Bb/IV"
+  },
+  "F | Classic Rock": {
+    "description": "I – IV – V – I",
+    "chords": "I:F(F-A-C) IV:Bb(Bb-D-F) V:C(C-E-G) I:F(F-A-C)",
+    "player": "I:F IV:Bb V:C I:F",
+    "diagrams": "F/I Bb/IV C/V"
+  },
+  "F | Metal": {
+    "description": "i – bII – bIII – bVII",
+    "chords": "i:Fm(F-Ab-C) bII:Gb(Gb-Bb-Db) bIII:Ab(Ab-C-Eb) bVII:Eb(Eb-G-Bb)",
+    "player": "i:Fm bII:Gb bIII:Ab bVII:Eb",
+    "diagrams": "Fm/i Gb/bII Ab/bIII Eb/bVII"
+  },
+  "F | Rock Ballad": {
+    "description": "I – iii – IV – V",
+    "chords": "I:F(F-A-C) iii:Am(A-C-E) IV:Bb(Bb-D-F) V:C(C-E-G)",
+    "player": "I:F iii:Am IV:Bb V:C",
+    "diagrams": "F/I Am/iii Bb/IV C/V"
+  },
+  "F | Pop Punk": {
+    "description": "vi – IV – I – V",
+    "chords": "vi:Dm(D-F-A) IV:Bb(Bb-D-F) I:F(F-A-C) V:C(C-E-G)",
+    "player": "vi:Dm IV:Bb I:F V:C",
+    "diagrams": "Dm/vi Bb/IV F/I C/V"
+  },
+  "F | Cinematic": {
+    "description": "I – III – IV – iv",
+    "chords": "I:F(F-A-C) III:A(A-Db-E) IV:Bb(Bb-D-F) iv:Bbm(Bb-Db-F)",
+    "player": "I:F III:A IV:Bb iv:Bbm",
+    "diagrams": "F/I A/III Bb/IV Bbm/iv"
+  },
+  "F | Pop Hybrid": {
+    "description": "I – V – vi – I7 – IV – iv – I",
+    "chords": "I:F(F-A-C) V:C(C-E-G) vi:Dm(D-F-A) I7:F7(F-A-C-Eb) IV:Bb(Bb-D-F) iv:Bbm(Bb-Db-F) I:F(F-A-C)",
+    "player": "I:F V:C vi:Dm I7:F7 IV:Bb iv:Bbm I:F",
+    "diagrams": "F/I C/V Dm/vi F7/I7 Bb/IV Bbm/iv"
+  },
+  "F | Pop Crossover": {
+    "description": "I – V7/vi – IV – iv – I",
+    "chords": "I:F(F-A-C) V7/vi:A7(A-Db-E-G) IV:Bb(Bb-D-F) iv:Bbm(Bb-Db-F) I:F(F-A-C)",
+    "player": "I:F V7/vi:A7 IV:Bb iv:Bbm I:F",
+    "diagrams": "F/I A7/V7/vi Bb/IV Bbm/iv"
+  },
+  "F | Aeolian Modal": {
+    "description": "i – VI – III – VII",
+    "chords": "i:Fm(F-Ab-C) VI:Db(Db-F-Ab) III:Ab(Ab-C-Eb) VII:Eb(Eb-G-Bb)",
+    "player": "i:Fm VI:Db III:Ab VII:Eb",
+    "diagrams": "Fm/i Db/VI Ab/III Eb/VII"
+  },
+  "F | Ballad": {
+    "description": "I – bVII – IV – I",
+    "chords": "I:F(F-A-C) bVII:Eb(Eb-G-Bb) IV:Bb(Bb-D-F) I:F(F-A-C)",
+    "player": "I:F bVII:Eb IV:Bb I:F",
+    "diagrams": "F/I Eb/bVII Bb/IV"
+  },
+  "F | Modal Rock": {
+    "description": "I – II – IV – bVII – I",
+    "chords": "I:F(F-A-C) II:G(G-B-D) IV:Bb(Bb-D-F) bVII:Eb(Eb-G-Bb) I:F(F-A-C)",
+    "player": "I:F II:G IV:Bb bVII:Eb I:F",
+    "diagrams": "F/I G/II Bb/IV Eb/bVII"
+  },
+  "F | Mixolydian Rock": {
+    "description": "I – V – I – V – bVII – IV – bVII – IV",
+    "chords": "I:F(F-A-C) V:C(C-E-G) I:F(F-A-C) V:C(C-E-G) bVII:Eb(Eb-G-Bb) IV:Bb(Bb-D-F) bVII:Eb(Eb-G-Bb) IV:Bb(Bb-D-F)",
+    "player": "I:F V:C I:F V:C bVII:Eb IV:Bb bVII:Eb IV:Bb",
+    "diagrams": "F/I C/V Eb/bVII Bb/IV"
+  },
+  "F | Flamenco": {
+    "description": "i – VII – VI – V",
+    "chords": "i:Fm(F-Ab-C) VII:Eb(Eb-G-Bb) VI:Db(Db-F-Ab) V:C(C-E-G)",
+    "player": "i:Fm VII:Eb VI:Db V:C",
+    "diagrams": "Fm/i Eb/VII Db/VI C/V"
+  },
+  "F | Country Classic": {
+    "description": "I – vi – ii – V",
+    "chords": "I:F(F-A-C) vi:Dm(D-F-A) ii:Gm(G-Bb-D) V:C(C-E-G)",
+    "player": "I:F vi:Dm ii:Gm V:C",
+    "diagrams": "F/I Dm/vi Gm/ii C/V"
+  },
+  "F | Nashville Turnaround": {
+    "description": "ii – V – I",
+    "chords": "ii:Gm(G-Bb-D) V:C(C-E-G) I:F(F-A-C)",
+    "player": "ii:Gm V:C I:F",
+    "diagrams": "Gm/ii C/V F/I"
+  }
+}
