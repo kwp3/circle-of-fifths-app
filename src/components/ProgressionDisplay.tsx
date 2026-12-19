@@ -1,6 +1,6 @@
 'use client';
 
-import { PROGRESSION_PATTERNS, getProgression, ProgressionPattern } from '@/lib/musicTheory';
+import { PROGRESSION_PATTERNS, getProgression, getProgressionDescription, ProgressionPattern } from '@/lib/musicTheory';
 import ChordDiagram from './ChordDiagram';
 
 interface ProgressionDisplayProps {
@@ -50,7 +50,7 @@ export default function ProgressionDisplay({
             </option>
           ))}
         </select>
-        <p className="text-[10px] sm:text-xs text-slate-400 mt-1.5 sm:mt-2">{selectedPattern.description}</p>
+        <p className="text-[10px] sm:text-xs text-slate-400 mt-1.5 sm:mt-2">{getProgressionDescription(selectedPattern, isMinor)}</p>
       </div>
 
       {/* Progression Display */}
