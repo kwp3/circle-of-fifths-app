@@ -28,8 +28,11 @@ This runs, in order, and stops at the first failure:
    it never tests a server it didn't start,
 1. `npm run lint` with `--max-warnings=0` (must be 0 problems),
 2. `npm run build`,
-3. `scripts/behaviour-check.mjs` and then `scripts/spelling-check.mjs` (all 24 keys' diatonic
-   chord spelling) against its own `next start` of that build on `VERIFY_PORT`.
+3. `scripts/behaviour-check.mjs`, then `scripts/spelling-check.mjs` (all 24 keys' diatonic
+   chord spelling), then `scripts/progression-check.mjs` (every pattern in all 12 minor keys uses
+   only the key's own chords with matching numerals, diagrams and audio; all 12 major keys match
+   `scripts/progression-major-baseline.json`, recorded from main 8f7f41e) against its own
+   `next start` of that build on `VERIFY_PORT`.
 
 The behaviour check drives headless Google Chrome through `playwright-core` (set
 `CHROME_PATH` to use another Chrome/Chromium binary). It instruments Web Audio and checks:
@@ -54,7 +57,8 @@ Also run `npm audit` (expected: 0 vulnerabilities) when dependencies change.
 
 ## Where things are
 
-- `src/lib/musicTheory.ts` scales, diatonic chords, progression patterns, key spelling
+- `src/lib/musicTheory.ts` scales, diatonic chords, progression patterns (`MINOR_PROGRESSIONS` is
+  the minor-key version of each pattern), key spelling
 - `src/lib/chordDiagrams.ts` guitar shapes (frets low E to high E, -1 muted, absolute fret numbers)
 - `src/lib/audioEngine.ts` chord synthesis
 - `src/components/*` UI; `src/app/page.tsx` holds key, tempo, pattern and beats-per-chord state

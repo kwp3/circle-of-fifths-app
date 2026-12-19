@@ -1,5 +1,5 @@
-// npm run verify: lint, production build, then the headless behaviour and 24-key spelling
-// checks against a `next start` server that this script starts from the build it just made,
+// npm run verify: lint, production build, then the headless behaviour, 24-key spelling and
+// progression checks against a `next start` server that this script starts from the build it just made,
 // on 127.0.0.1:VERIFY_PORT (default 3123). Exits non-zero if any step fails.
 //
 // It never tests a server it did not start:
@@ -175,7 +175,7 @@ try {
   await proveOwnership('before the checks');
   console.log(`server pid ${server.pid} ready at ${url} (ownership verified: BUILD_ID ${buildId})`);
 
-  for (const [name, script] of [['behaviour check', 'scripts/behaviour-check.mjs'], ['spelling check (24 keys)', 'scripts/spelling-check.mjs']]) {
+  for (const [name, script] of [['behaviour check', 'scripts/behaviour-check.mjs'], ['spelling check (24 keys)', 'scripts/spelling-check.mjs'], ['progression check (24 keys x 15 patterns)', 'scripts/progression-check.mjs']]) {
     failedAt = name;
     console.log(`\n=== ${name}: node ${script} ${url}`);
     const checkRun = run(process.execPath, [script, url]);
@@ -201,5 +201,5 @@ try {
   killTree(current);
   killTree(server);
 }
-console.log(code === 0 ? '\nverify passed: port check, lint, build, server ownership, behaviour check and 24-key spelling check' : `\nverify FAILED at ${failedAt}`);
+console.log(code === 0 ? '\nverify passed: port check, lint, build, server ownership, behaviour check, 24-key spelling check and progression check' : `\nverify FAILED at ${failedAt}`);
 process.exit(code);
