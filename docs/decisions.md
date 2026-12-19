@@ -100,7 +100,8 @@ so dominant-flavoured steps use v.
 minor pattern that is not one of the seven triads listed under the key's "Chords in" row. It
 is kept on purpose: it is the key's own i chord plus its natural-minor 7th, so every note is in
 the key; it mirrors the major pattern's I7 slot; and the existing behaviour check
-(scripts/behaviour-check.mjs) requires Am7 in A minor Pop Hybrid. progression-check.mjs$nlallows it only as the tonic m7 spelled from the key. Ken may switch it to a plain i later as a
+(scripts/behaviour-check.mjs) requires Am7 in A minor Pop Hybrid. progression-check.mjs
+allows it only as the tonic m7 spelled from the key. Ken may switch it to a plain i later as a
 separate change (that would also mean updating the behaviour check with his approval).
 
 | Pattern | Major (unchanged) | Minor | Why |
